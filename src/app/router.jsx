@@ -19,7 +19,7 @@
 // oxlint-disable react/only-export-components
 
 import { lazy, Suspense } from 'react';
-import { createBrowserRouter, Navigate, Outlet } from 'react-router-dom';
+import { createBrowserRouter, Outlet } from 'react-router-dom';
 import PublicLayout from '../components/public/PublicLayout.jsx';
 import PublicRoute from '../components/layout/PublicRoute.jsx';
 import ProtectedRoute from '../components/layout/ProtectedRoute.jsx';
@@ -33,6 +33,7 @@ const EditionsPage = lazy(() => import('../features/public/EditionsPage.jsx'));
 const AboutPage = lazy(() => import('../features/public/AboutPage.jsx'));
 const HallOfStarsPage = lazy(() => import('../features/public/HallOfStarsPage.jsx'));
 const PublicSponsorsPage = lazy(() => import('../features/public/PublicSponsorsPage.jsx'));
+const AcademyPage = lazy(() => import('../features/public/AcademyPage.jsx'));
 const NotFoundPublicPage = lazy(() => import('../features/public/NotFoundPublicPage.jsx'));
 
 // ── Páginas do painel (carregadas sob demanda) ──
@@ -62,6 +63,7 @@ const EditTestimonialPage = lazy(() => import('../features/testimonials/EditTest
 const BannersPage = lazy(() => import('../features/banners/BannersPage.jsx'));
 const CreateBannerPage = lazy(() => import('../features/banners/CreateBannerPage.jsx'));
 const EditBannerPage = lazy(() => import('../features/banners/EditBannerPage.jsx'));
+const AcademyPanelPage = lazy(() => import('../features/academy/AcademyPanelPage.jsx'));
 const SettingsPage = lazy(() => import('../features/settings/SettingsPage.jsx'));
 
 /** Envolve uma página no limite de Suspense usado por todas as rotas. */
@@ -106,10 +108,7 @@ export const router = createBrowserRouter([
           // público (rota * abaixo), decisão explícita — reportada ao pedir
           // este ajuste.
 
-          // Academy ainda não tem página. A rota fica de pé para não quebrar
-          // links já divulgados, mas não aparece mais no menu (ver NAV_LINKS
-          // em PublicNavbar.jsx).
-          { path: '/academy', element: <Navigate to="/" replace /> },
+          { path: '/academy', element: suspended(AcademyPage) },
 
           // 404 do site. O splat aqui é o mais genérico do router: qualquer rota
           // estática ou /painel/* declarada abaixo é mais específica e ganha dele
@@ -162,6 +161,7 @@ export const router = createBrowserRouter([
           { path: '/painel/banners', element: suspended(BannersPage) },
           { path: '/painel/banners/novo', element: suspended(CreateBannerPage) },
           { path: '/painel/banners/:id/editar', element: suspended(EditBannerPage) },
+          { path: '/painel/academy', element: suspended(AcademyPanelPage) },
           { path: '/painel/configuracoes', element: suspended(SettingsPage) },
 
           // Desenvolvimento

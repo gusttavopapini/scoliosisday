@@ -7,7 +7,7 @@ import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   LayoutDashboard, Calendar, Users, Building2, Star,
-  FileText, Quote, Image, Settings, Menu, X, LogOut,
+  FileText, Quote, Image, Settings, Menu, X, LogOut, GraduationCap,
 } from 'lucide-react';
 import t from '../i18n/pt-BR.js';
 import { useAuth } from '../hooks/useAuth.js';
@@ -27,6 +27,7 @@ const NAV_ITEMS = [
   { key: 'schedules',     icon: FileText,        label: t.nav.schedules,       href: '/painel/programacoes' },
   { key: 'testimonials',  icon: Quote,           label: t.nav.testimonials,    href: '/painel/depoimentos' },
   { key: 'banners',       icon: Image,           label: t.nav.banners,         href: '/painel/banners' },
+  { key: 'academy',       icon: GraduationCap,   label: t.nav.academy,         href: '/painel/academy' },
   { key: 'settings',      icon: Settings,        label: t.nav.settings,        href: '/painel/configuracoes' },
   { key: 'staff',         icon: Star,            label: t.nav.staff,           href: '/painel/staff', module: 'staff' },
 ];

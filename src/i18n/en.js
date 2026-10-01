@@ -42,6 +42,7 @@ const t = {
     schedules: 'Schedule',
     testimonials: 'Testimonials',
     banners: 'Banners',
+    academy: 'Academy',
     staff: 'Team',
     logout: 'Sign out',
   },

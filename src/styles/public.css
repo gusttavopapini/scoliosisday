@@ -412,6 +412,16 @@
   padding-inline: var(--gutter);
 }
 
+/* Aviso de prévia: a página Academy oculta, vista por alguém logado no
+   painel (ver AcademyPage.jsx). Visitante nunca vê esta faixa. */
+.sdp-preview-notice {
+  padding: var(--space-3) var(--gutter);
+  background: var(--teal-050);
+  color: var(--teal-700);
+  font-size: var(--text-sm);
+  text-align: center;
+}
+
 /* ============================================================
    7. 404 PÚBLICO
    ============================================================ */

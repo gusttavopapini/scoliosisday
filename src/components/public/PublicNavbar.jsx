@@ -10,19 +10,21 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage.js';
 import { useCurrentPublicEvent } from '../../hooks/useEvents.js';
+import { useAcademy } from '../../hooks/useAcademy.js';
 import logoWhite from '../../assets/logo-white.svg';
 
 /** Rótulo de cada link vem do dicionário: a chave é resolvida em render.
  * Esta lista alimenta tanto a barra do desktop quanto a gaveta mobile, que
  * renderizam o mesmo array — tirar um item daqui o remove dos dois.
- * Academy não entra: a rota /academy segue existindo (redireciona para a
- * home), mas sem link visível no menu. Depoimentos também não entra: a
+ * Academy é condicional (`requiresAcademy`): só aparece com a página
+ * ativada no painel (settings/academy.isVisible). Depoimentos não entra: a
  * página /depoimentos foi removida, os depoimentos vivem só na Home agora
  * (ver #depoimentos em HomePage.jsx) — sem link próprio no menu. */
 const NAV_LINKS = [
   { key: 'home',        to: '/',                 end: true },
   { key: 'about',       to: '/sobre' },
   { key: 'editions',    to: '/edicoes' },
+  { key: 'academy',     to: '/academy',          requiresAcademy: true },
   { key: 'hallOfStars', to: '/hall-de-estrelas' },
   { key: 'sponsors',    to: '/patrocinadores' },
 ];
@@ -36,6 +38,8 @@ export default function PublicNavbar() {
   const { t, lang, languages, setLanguage } = useLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
   const { pathname } = useLocation();
+  const { data: academyData } = useAcademy();
+  const showAcademy = academyData?.isVisible === true;
 
   // O CTA espelha o evento em destaque: rótulo e link saem do próprio evento.
   // Enquanto a busca não responde — ou quando não há destaque publicado — cai
@@ -92,7 +96,7 @@ export default function PublicNavbar() {
     );
   }
 
-  const links = NAV_LINKS.map(({ key, to, end }) => (
+  const links = NAV_LINKS.filter(({ requiresAcademy }) => !requiresAcademy || showAcademy).map(({ key, to, end }) => (
     <NavLink
       key={key}
       to={to}

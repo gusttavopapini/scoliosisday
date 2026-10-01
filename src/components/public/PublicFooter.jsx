@@ -8,6 +8,7 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../../hooks/useLanguage.js';
 import { useSocialLinks } from '../../hooks/useSettings.js';
+import { useAcademy } from '../../hooks/useAcademy.js';
 import { getSocialPlatform } from '../../utils/socialPlatforms.js';
 import logoColor from '../../assets/logo-color.svg';
 
@@ -18,6 +19,7 @@ const FOOTER_LINKS = [
   { key: 'home', to: '/' },
   { key: 'about', to: '/sobre' },
   { key: 'editions', to: '/edicoes' },
+  { key: 'academy', to: '/academy', requiresAcademy: true },
   { key: 'hallOfStars', to: '/hall-de-estrelas' },
   { key: 'sponsors', to: '/patrocinadores' },
 ];
@@ -25,6 +27,8 @@ const FOOTER_LINKS = [
 export default function PublicFooter() {
   const { t } = useLanguage();
   const { data: socialLinks = [] } = useSocialLinks();
+  const { data: academyData } = useAcademy();
+  const showAcademy = academyData?.isVisible === true;
 
   // Só ativos, na ordem cadastrada no painel (/painel/configuracoes) —
   // mesmo padrão de "seções sem dado se ocultam" usado no resto do site:
@@ -47,7 +51,7 @@ export default function PublicFooter() {
           <div className="sd-footer__cols">
             <nav className="sd-footer__col" aria-label={t.site.footerNavLabel}>
               <b>{t.site.footerSiteMap}</b>
-              {FOOTER_LINKS.map(({ key, to }) => (
+              {FOOTER_LINKS.filter(({ requiresAcademy }) => !requiresAcademy || showAcademy).map(({ key, to }) => (
                 <Link key={key} to={to}>{t.site[key]}</Link>
               ))}
             </nav>

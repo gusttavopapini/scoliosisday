@@ -50,6 +50,7 @@ const t = {
     schedules: 'Programação',
     testimonials: 'Depoimentos',
     banners: 'Banners',
+    academy: 'Academy',
     staff: 'Equipe',
     // "Redes Sociais", não "Configurações" — a página só edita redes
     // sociais hoje; rótulo do módulo só no painel, rota não muda.

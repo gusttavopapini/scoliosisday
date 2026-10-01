@@ -90,6 +90,29 @@ service firebase.storage {
       allow write: if isPanelUser() && underMB(5) && isImage('jpeg|png|webp');
     }
 
+    // ── Academy (/painel/academy, documento único settings/academy) ──
+    // O vídeo vem antes do curinga de banner pelo mesmo motivo de
+    // events/{eventId}/video: sem a regra própria, ele cairia na de imagem.
+    // Os banners ficam na raiz da pasta (academy/banner-desktop-<id>.jpg).
+    //
+    // delete separado de create/update: num delete request.resource é null,
+    // e as checagens de tamanho/tipo falhariam — o arquivo trocado no painel
+    // (deleteFile) ficaria órfão no Storage.
+    match /academy/video/{fileName} {
+      allow read:   if true;
+      allow create, update: if isPanelUser()
+                   && underMB(100)
+                   && (request.resource.contentType == 'video/mp4'
+                       || request.resource.contentType == 'video/webm');
+      allow delete: if isPanelUser();
+    }
+
+    match /academy/{fileName} {
+      allow read:   if true;
+      allow create, update: if isPanelUser() && underMB(5) && isImage('jpeg|png|webp');
+      allow delete: if isPanelUser();
+    }
+
     // ── Imagem de preview de link (og:image) ──
     // Configuração global do site, editada em /painel/redes-sociais e lida
     // pelo scripts/prerender-seo.mjs na hora do build.

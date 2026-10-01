@@ -30,6 +30,10 @@
 // O bloco é all-or-nothing entre título e vídeo; o subtítulo é opcional
 // mesmo com o bloco preenchido. A regra vive no eventSchema (superRefine)
 // — aqui só se exibem as mensagens que ela produz.
+//
+// Também é o passo de vídeo da Academy (AcademyStepVideo.jsx), que passa
+// `uploadPath` (pasta própria no Storage, fora de events/) e `description`
+// — o resto do comportamento é idêntico, de propósito.
 
 import { Link2, UploadCloud } from 'lucide-react';
 import { getVideoEmbedInfo, isPlatformVideoUrl } from '../../../../utils/videoEmbed.js';
@@ -45,7 +49,8 @@ const SOURCE_TABS = [
 /**
  * @param {{
  *   register: Function, errors: object, watch: Function, setValue: Function,
- *   eventId: string, onUploadingChange?: (isUploading: boolean) => void,
+ *   eventId?: string, onUploadingChange?: (isUploading: boolean) => void,
+ *   uploadPath?: string, description?: string,
  * }} props
  */
 export default function EventStepVideo({
@@ -55,6 +60,8 @@ export default function EventStepVideo({
   setValue,
   eventId,
   onUploadingChange,
+  uploadPath = `events/${eventId}/video/main`,
+  description = 'Uma seção de vídeo na página desta edição. Deixe em branco para não exibir esta seção na página da edição.',
 }) {
   const videoErrors = errors.videoBlock ?? {};
   const videoUrl = watch('videoBlock.videoUrl') ?? '';
@@ -99,10 +106,7 @@ export default function EventStepVideo({
     <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-5)' }}>
       <div>
         <h2 className="sd-subtitle">Vídeo</h2>
-        <p className="sd-muted">
-          Uma seção de vídeo na página desta edição. Deixe em branco para não exibir esta seção
-          na página da edição.
-        </p>
+        <p className="sd-muted">{description}</p>
       </div>
 
       <div className="sd-card" style={{ padding: 'var(--space-6)' }}>
@@ -159,7 +163,7 @@ export default function EventStepVideo({
               <VideoUploader
                 value={videoUrl}
                 onChange={handleUploadChange}
-                path={`events/${eventId}/video/main`}
+                path={uploadPath}
                 maxSizeMB={maxSizeMB}
                 allowedTypes={allowedTypes}
                 onUploadingChange={onUploadingChange}
@@ -195,7 +199,7 @@ export default function EventStepVideo({
                   <div className="sdp-video-embed" style={{ marginTop: 'var(--space-2)' }}>
                     <iframe
                       src={embed.embedUrl}
-                      title="Prévia do vídeo da edição"
+                      title="Prévia do vídeo"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                       allowFullScreen
                     />
