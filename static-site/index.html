@@ -1,0 +1,1575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scoliosis Day | O maior encontro sobre escoliose do Brasil</title>
+<meta name="description" content="O Scoliosis Day reúne cirurgiões, fisioterapeutas e profissionais da saúde para o maior encontro sobre escoliose do Brasil.">
+<link rel="canonical" href="https://scoliosisday.com/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#14bac2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scoliosis Day">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://scoliosisday.com/">
+<meta property="og:title" content="Scoliosis Day | O maior encontro sobre escoliose do Brasil">
+<meta property="og:description" content="O Scoliosis Day reúne cirurgiões, fisioterapeutas e profissionais da saúde para o maior encontro sobre escoliose do Brasil.">
+<meta property="og:image" content="https://scoliosisday.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scoliosis Day">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scoliosis Day | O maior encontro sobre escoliose do Brasil">
+<meta name="twitter:description" content="O Scoliosis Day reúne cirurgiões, fisioterapeutas e profissionais da saúde para o maior encontro sobre escoliose do Brasil.">
+<meta name="twitter:image" content="https://scoliosisday.com/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/og-image.png">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2");font-weight:700 800;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  --teal:#00B9C8; --teal-d:#0097A7; --teal-t:#00808E; --teal-l:#DDF6F9; --teal-xl:#F2FBFC;
+  --orange:#F98B3B; --orange-d:#E4701F; --orange-l:#FFE9D8;
+  --ink:#0C2F38; --muted:#4A6670; --line:#D3E7EB; --paper:#fff;
+  --serif:"Bricolage Grotesque","Hanken Grotesk",system-ui,sans-serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:var(--sans);color:var(--ink);background:#E9EEF0;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+
+/* barra de prévia (removida no ar) */
+.bar{display:none}
+.bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;background:#fff;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);z-index:100}
+.bar b{color:var(--ink);font-weight:600}
+.seg{display:flex;background:var(--teal-xl);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:500;color:var(--muted)}
+.seg button.on{background:var(--teal);color:var(--ink)}
+.stage{flex:1;min-height:0;display:flex;justify-content:center;padding:0}
+.device{position:relative;width:100%;height:100%;container:dev/inline-size;background:#fff;overflow:hidden;transition:width .5s var(--ease),border-radius .5s var(--ease)}
+body.mob .stage{padding:14px 0;background:#E9EEF0}
+body.mob .device{width:392px;border-radius:34px;box-shadow:0 30px 80px -20px rgba(12,47,56,.35),0 0 0 8px #0C2F38}
+.vp{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){.vp{scroll-behavior:auto}}
+
+/* tipografia */
+.display{font-family:var(--serif);font-weight:600;letter-spacing:-.035em;line-height:1.04}
+h1.display{font-size:clamp(2.2rem,4.5cqw,4.6rem)}
+h2.display{font-size:clamp(1.9rem,3.5cqw,3.3rem)}
+h3.display{font-size:clamp(1.4rem,2cqw,1.9rem);line-height:1.12}
+.lead{font-size:clamp(1.05rem,1.35cqw,1.3rem);line-height:1.55;max-width:34em}
+.small{font-size:.95rem;line-height:1.6;color:var(--muted)}
+.kick{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-t)}
+.wrap{width:min(1240px,100% - clamp(40px,8cqw,120px));margin-inline:auto}
+section{padding-block:clamp(64px,10cqw,128px)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:600;font-size:1rem;transition:transform .35s var(--ease),background .25s,box-shadow .25s;white-space:nowrap}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn.or{background:var(--orange);color:var(--ink);box-shadow:0 12px 30px -10px rgba(228,112,31,.7)}
+.btn.or:hover{transform:translateY(-2px);background:#FF9A50}
+.btn.gh{border:2px solid var(--ink);color:var(--ink)}
+.btn.gh:hover{background:var(--ink);color:#fff}
+.btn.tl{background:var(--teal);color:var(--ink)}
+.btn.tl:hover{transform:translateY(-2px);background:#18CAD8}
+.btn.wh{background:#fff;color:var(--ink)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;height:76px;display:flex;align-items:center;transition:background .35s,box-shadow .35s,height .35s}
+.nav.sc{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);height:68px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:block;height:44px;position:relative;width:116px}
+.logo img{position:absolute;inset:0;height:100%;width:auto;transition:opacity .3s}
+.logo .c{opacity:0}.nav.sc .logo .c{opacity:1}.nav.sc .logo .w{opacity:0}
+.links{display:flex;gap:4px;position:relative}
+.links a{position:relative;z-index:1;padding:10px 16px;border-radius:999px;font-weight:500;font-size:.97rem;transition:color .25s}
+.links .pill{position:absolute;z-index:0;top:0;bottom:0;border-radius:999px;background:rgba(255,255,255,.55);transition:left .45s var(--ease),width .45s var(--ease),opacity .3s;opacity:0}
+.nav.sc .links .pill{background:var(--teal-l)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.55);place-items:center}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);box-shadow:0 6px 0 var(--ink),0 -6px 0 var(--ink)}
+.navcta{display:inline-flex}
+@container dev (max-width:900px){.links,.navcta{display:none}.burger{display:grid}.logo{height:38px;width:100px}}
+
+.menu{position:absolute;inset:0;z-index:60;background:var(--teal);clip-path:circle(0 at 92% 5%);transition:clip-path .7s var(--ease);pointer-events:none;display:flex;flex-direction:column;padding:22px 26px 30px}
+.menu.on{clip-path:circle(150% at 92% 5%);pointer-events:auto}
+.menu .top{display:flex;justify-content:space-between;align-items:center}
+.menu .top img{height:38px}
+.mclose{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.55);font-size:26px;line-height:1}
+.menu nav{margin-top:auto;display:flex;flex-direction:column}
+.menu nav a{font-family:var(--serif);font-size:clamp(2.2rem,11cqw,3.6rem);line-height:1.12;padding:6px 0;opacity:0;transform:translateY(20px);transition:opacity .5s,transform .6s var(--ease)}
+.menu.on nav a{opacity:1;transform:none}
+.menu.on nav a:nth-child(2){transition-delay:.06s}.menu.on nav a:nth-child(3){transition-delay:.12s}.menu.on nav a:nth-child(4){transition-delay:.18s}.menu.on nav a:nth-child(5){transition-delay:.24s}.menu.on nav a:nth-child(6){transition-delay:.3s}
+.menu .btn{margin-top:26px;align-self:flex-start}
+
+/* páginas */
+.page{display:none}
+.page.on{display:block;animation:pin .7s var(--ease)}
+@keyframes pin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.page.on{animation:none}}
+
+/* hero */
+.hero{position:relative;margin-top:-76px;min-height:max(680px,100%);overflow:hidden;background:
+  radial-gradient(ellipse 60% 70% at 72% 42%,#6FE6F0 0%,rgba(111,230,240,0) 62%),
+  linear-gradient(160deg,#10C6D5 0%,#00B3C3 45%,#0094A6 100%);color:var(--ink);display:flex;align-items:center;padding:110px 0 70px}
+.hero .grid{position:absolute;inset:0;opacity:.2;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 70% 80% at 72% 45%,#000 0%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 80% at 72% 45%,#000 0%,transparent 75%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.02fr 1fr;gap:20px;align-items:center}
+.hero h1{margin-bottom:26px}
+.hero .lead{color:#0A3A44;margin-bottom:36px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:14px}
+.stagewrap{position:relative;height:min(78vh,760px);min-height:520px}
+.stagewrap canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.arcs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tag{position:absolute;left:0;top:0;z-index:3;pointer-events:none;font-size:.78rem;font-weight:600;color:#fff;white-space:nowrap;display:flex;align-items:center;gap:10px;will-change:transform}
+.tag::before{content:"";width:44px;height:1.5px;background:#fff;opacity:.85}
+.tag em{font-style:normal;background:rgba(12,47,56,.82);padding:5px 10px;border-radius:8px;letter-spacing:.02em}
+.tag.o em{background:var(--orange);color:var(--ink)}
+.tag.l{flex-direction:row-reverse}
+.hint{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);font-size:.78rem;color:#0A3A44;opacity:.8;z-index:3;display:flex;gap:8px;align-items:center}
+.fallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center}
+.nogl .fallback{display:flex}
+@container dev (max-width:900px){
+  .hero{padding:104px 0 36px;min-height:0}
+  .hero .wrap{grid-template-columns:1fr;gap:0}
+  .stagewrap{height:min(92cqw,520px);min-height:340px;margin-top:8px}
+  .tag{font-size:.68rem}.tag::before{width:22px}
+}
+
+/* faixa de números */
+.facts{background:var(--teal-xl);padding-block:clamp(40px,6cqw,72px);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3cqw,48px)}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5.2cqw,5rem);line-height:1;color:var(--teal-t)}
+.fact b i{font-style:normal;color:var(--orange-d)}
+.fact span{display:block;margin-top:10px;font-size:.98rem;color:var(--muted);line-height:1.45;max-width:15em}
+@container dev (max-width:700px){.facts .wrap{grid-template-columns:1fr 1fr}}
+
+/* ecossistema */
+.eco .head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6cqw,90px);align-items:end;margin-bottom:clamp(36px,5cqw,64px)}
+.eco .cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4cqw,32px)}
+.pcard{position:relative;border-radius:28px;padding:clamp(26px,3.4cqw,48px);overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .5s var(--ease)}
+.pcard:hover{transform:translateY(-6px)}
+.pcard.a{background:var(--teal);color:var(--ink)}
+.pcard.b{background:var(--orange);color:var(--ink)}
+.pcard .no{position:absolute;top:20px;right:26px;font-family:var(--serif);font-size:7rem;line-height:1;opacity:.18}
+.pcard h3{margin-bottom:14px}
+.pcard p{max-width:30em;line-height:1.55}
+.pcard .more{margin-top:22px;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3cqw,44px);margin-top:clamp(40px,6cqw,80px);border-top:1px solid var(--line);padding-top:clamp(28px,4cqw,52px)}
+.pillars h4{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.1;margin-bottom:10px}
+.pillars p{color:var(--muted);line-height:1.6}
+@container dev (max-width:820px){.eco .head,.eco .cards,.pillars{grid-template-columns:1fr}}
+
+/* visualizador 3D */
+.viewer{background:var(--teal-xl)}
+.vbox{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(20px,3cqw,48px);align-items:stretch}
+.vtext{display:flex;flex-direction:column;justify-content:center;gap:22px}
+.range{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+.range label{display:flex;justify-content:space-between;font-weight:600}
+.range output{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--teal-t)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--orange));outline-offset:8px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-shadow:0 4px 12px rgba(0,0,0,.25);cursor:grab}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid var(--ink);cursor:grab}
+.vpanel{position:relative;border-radius:32px;overflow:hidden;min-height:560px;background:radial-gradient(ellipse 60% 60% at 50% 45%,#6FE6F0 0%,rgba(111,230,240,0) 70%),linear-gradient(165deg,#10C6D5,#0094A6);box-shadow:0 40px 80px -40px rgba(0,120,135,.7)}
+.vpanel canvas{position:absolute;inset:0;width:100%;height:100%}
+.vpanel .hud{position:absolute;left:22px;top:20px;color:var(--ink);font-size:.82rem;font-weight:600;z-index:3;letter-spacing:.04em}
+.vpanel .hud2{position:absolute;right:22px;bottom:18px;color:#0A3A44;font-size:.8rem;z-index:3;text-align:right;max-width:18em}
+@container dev (max-width:900px){.vbox{grid-template-columns:1fr}.vpanel{min-height:460px}}
+
+/* fotos */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(90px,13cqw,190px);gap:clamp(10px,1.4cqw,20px)}
+.ph{position:relative;border-radius:24px;overflow:hidden;background:var(--teal-l)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ph:hover img{transform:scale(1.05)}
+.ph figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);color:var(--ink);font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:99px}
+.g1{grid-column:1/8;grid-row:1/4}.g2{grid-column:8/13;grid-row:1/3}.g3{grid-column:8/13;grid-row:3/6}.g4{grid-column:1/5;grid-row:4/6}.g5{grid-column:5/8;grid-row:4/6}
+@container dev (max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.g1{grid-column:1/3;grid-row:auto/span 2}.g2,.g3,.g4,.g5{grid-column:auto;grid-row:auto}.g3{grid-column:1/3}}
+
+/* hall */
+.hall{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2cqw,26px)}
+.star{position:relative;border-radius:26px;background:#fff;border:1px solid var(--line);padding:26px 24px 24px;display:flex;flex-direction:column;gap:14px;text-align:left;transition:transform .5s var(--ease),box-shadow .4s,border-color .3s;transform-style:preserve-3d;will-change:transform}
+.star:hover{box-shadow:0 30px 60px -30px rgba(0,151,167,.55);border-color:var(--teal)}
+.mono{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:2.4rem;color:var(--ink);background:var(--teal)}
+.star:nth-child(2) .mono{background:var(--orange)}.star:nth-child(4) .mono{background:var(--orange)}
+.star h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.08}
+.star .btn{align-self:flex-start;padding:10px 18px;font-size:.9rem;margin-top:auto}
+.find{display:flex;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:99px;padding:6px 8px 6px 22px;max-width:440px;background:#fff;margin-top:20px}
+.find input{flex:1;border:0;outline:0;font:inherit;padding:10px 0;background:none;color:var(--ink)}
+.find:focus-within{border-color:var(--teal)}
+@container dev (max-width:900px){.hall{grid-template-columns:1fr 1fr}}
+@container dev (max-width:520px){.hall{grid-template-columns:1fr}}
+.drawer{position:absolute;inset:0;z-index:70;background:rgba(12,47,56,.55);display:none;align-items:flex-end;justify-content:center}
+.drawer.on{display:flex;animation:fin .3s}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+.drawer .sheet{background:#fff;width:min(640px,100%);border-radius:28px 28px 0 0;padding:34px 30px 38px;animation:up .5s var(--ease)}
+@keyframes up{from{transform:translateY(60px)}to{transform:none}}
+.sheet h3{margin:14px 0 10px}
+
+/* testemunho / apoio */
+.quote{background:var(--teal);color:var(--ink);border-radius:36px;padding:clamp(34px,6cqw,84px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4cqw,64px);align-items:center;position:relative;overflow:hidden}
+.quote blockquote{font-family:var(--serif);font-size:clamp(1.7rem,3.2cqw,3rem);line-height:1.12}
+.quote .who{margin-top:22px;font-weight:600}
+.quote .who span{font-weight:400}
+.quote .ph{aspect-ratio:4/3;border-radius:24px}
+@container dev (max-width:820px){.quote{grid-template-columns:1fr}}
+.apoio{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.chip{border:1.5px solid var(--line);border-radius:22px;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;font-family:var(--serif);font-size:1.7rem;transition:border-color .3s,transform .4s var(--ease)}
+.chip:hover{border-color:var(--teal);transform:translateY(-3px)}
+.chip small{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+
+.band{background:var(--orange);color:var(--ink);border-radius:36px;padding:clamp(34px,6cqw,84px);display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;position:relative;overflow:hidden}
+.band h2{max-width:11em}
+.band .side{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+@container dev (max-width:820px){.band{grid-template-columns:1fr}}
+
+/* page hero (internas) */
+.phero{position:relative;margin-top:-76px;padding:150px 0 clamp(60px,8cqw,110px);background:radial-gradient(ellipse 55% 90% at 85% 30%,#6FE6F0 0%,rgba(111,230,240,0) 65%),linear-gradient(160deg,#10C6D5,#0094A6);overflow:hidden}
+.phero .wrap{position:relative;z-index:2}
+.phero h1{max-width:12em;margin-bottom:20px}
+.phero .lead{color:#0A3A44}
+.phero .arcs2{position:absolute;right:-4%;top:10%;height:90%;opacity:.9;pointer-events:none}
+@container dev (max-width:700px){.phero .arcs2{display:none}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4cqw,64px);align-items:center}
+@container dev (max-width:820px){.two{grid-template-columns:1fr}}
+.tile{border-radius:24px;padding:30px;border:1.5px solid var(--line);background:#fff}
+.tile h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;margin-bottom:8px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@container dev (max-width:700px){.tiles{grid-template-columns:1fr}}
+.names{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.names span{padding:9px 16px;border-radius:99px;background:var(--teal-l);font-weight:500;font-size:.95rem}
+.photo-tall{aspect-ratio:4/5}
+
+/* edições */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:34px;justify-content:center}
+.tabs button{padding:12px 24px;border-radius:99px;border:1.5px solid var(--line);font-weight:600;transition:all .3s}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tabs button:not(.on):hover{border-color:var(--teal)}
+.ed{display:none}.ed.on{display:block;animation:pin .6s var(--ease)}
+.num{font-family:var(--serif);font-size:clamp(3.4rem,8cqw,7.5rem);line-height:.9;color:var(--teal-t)}
+.todo{border:2px dashed var(--teal);border-radius:24px;padding:34px;background:var(--teal-xl);color:var(--muted);line-height:1.6}
+
+/* academy */
+.price{border-radius:36px;background:#fff;border:1.5px solid var(--line);padding:clamp(28px,4cqw,52px);box-shadow:0 50px 90px -50px rgba(0,151,167,.6);display:flex;flex-direction:column;gap:18px}
+.price .old{color:var(--muted);text-decoration:line-through}
+.price .big{font-family:var(--serif);font-size:clamp(3rem,6cqw,5.2rem);line-height:1}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.count div{background:var(--teal-l);border-radius:18px;padding:14px 8px;text-align:center}
+.count b{display:block;font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1}
+.count span{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.checks{display:grid;gap:12px;list-style:none}
+.checks li{display:flex;gap:12px;align-items:flex-start;line-height:1.45}
+.checks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230C2F38' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/70% no-repeat;margin-top:2px}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@container dev (max-width:820px){.items{grid-template-columns:1fr}}
+
+/* patrocinadores */
+.logos{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.logos div{border:1.5px solid var(--line);border-radius:26px;height:170px;display:grid;place-items:center;font-family:var(--serif);font-size:2rem;transition:all .4s var(--ease)}
+.logos div:hover{border-color:var(--teal);transform:translateY(-4px);background:var(--teal-xl)}
+
+/* footer */
+footer{position:relative;background:linear-gradient(165deg,#10C6D5,#0094A6);color:var(--ink);padding:clamp(56px,8cqw,100px) 0 34px;overflow:hidden}
+footer .row{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:34px}
+footer img{height:84px;margin-bottom:18px}
+footer h5{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+footer a{display:block;padding:5px 0;font-weight:500}
+footer a:hover{text-decoration:underline}
+footer .end{margin-top:46px;padding-top:22px;border-top:1px solid rgba(12,47,56,.25);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.88rem}
+@container dev (max-width:700px){footer .row{grid-template-columns:1fr}}
+
+.datebar{background:#fff;border-bottom:1px solid var(--line)}
+.datebar .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(18px,3cqw,44px);align-items:center;padding-block:clamp(22px,3cqw,36px)}
+.dtl{display:flex;align-items:center;gap:14px}
+.dtl b{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5cqw,4.4rem);line-height:.95;color:var(--teal-t)}
+.dtl span{font-size:.95rem;line-height:1.25;color:var(--muted);font-weight:500}
+.dtl.big b{font-size:clamp(4rem,9cqw,8.5rem)}
+.datebar p{line-height:1.5;max-width:34em}
+@container dev (max-width:820px){.datebar .wrap{grid-template-columns:1fr}}
+.pil{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2cqw,26px)}
+.pl{border-radius:28px;padding:clamp(26px,3cqw,40px);background:#fff;border:1.5px solid var(--line);position:relative;overflow:hidden;transition:transform .5s var(--ease),border-color .3s}
+.pl:hover{transform:translateY(-6px);border-color:var(--teal)}
+.pl::after{content:"";position:absolute;left:0;top:0;width:100%;height:6px;background:var(--teal)}
+.pl:nth-child(2)::after{background:var(--orange)}
+.pl .en{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-t)}
+.pl h3{margin:12px 0 12px;font-size:clamp(1.8rem,2.6cqw,2.4rem)}
+.pl p{color:var(--muted);line-height:1.6}
+@container dev (max-width:900px){.pil{grid-template-columns:1fr}}
+.next{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5cqw,72px);align-items:center}
+.next .dtl{flex-direction:column;align-items:flex-start}
+@container dev (max-width:820px){.next{grid-template-columns:1fr}}
+.journey{margin-top:clamp(28px,4cqw,56px);background:var(--teal);border-radius:28px;padding:clamp(26px,4cqw,48px)}
+.mono.ph{overflow:hidden;padding:0}.mono.ph img{width:100%;height:100%;object-fit:cover}
+
+/* gradientes e refinos v3.1 */
+:root{--g-teal:linear-gradient(135deg,#2ED3E0 0%,#00B9C8 45%,#0094A6 100%);--g-or:linear-gradient(135deg,#FFAE62 0%,#F98B3B 50%,#EC6F1E 100%);--g-soft:linear-gradient(180deg,#F2FBFC 0%,#DDF6F9 100%)}
+.fact b,.num,.dtl b,.price .big,.count b,.range output{letter-spacing:-.04em;font-weight:600}
+.fact b,.num,.dtl b,.range output{background:var(--g-teal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fact b i{background:var(--g-or);-webkit-background-clip:text;background-clip:text;color:transparent}
+.price .big{background:linear-gradient(135deg,#0097A7,#00B9C8 55%,#F98B3B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn.or{background:var(--g-or);color:#0C2F38;box-shadow:0 14px 34px -12px rgba(228,112,31,.75)}
+.btn.or:hover{background:linear-gradient(135deg,#FFBE7E,#FA9548 50%,#EE7625)}
+.btn.tl{background:var(--g-teal)}
+.pcard.a{background:linear-gradient(145deg,#4FE0EB 0%,#00B9C8 50%,#008FA1 100%)}
+.pcard.b{background:linear-gradient(145deg,#FFC089 0%,#F98B3B 55%,#E4701F 100%)}
+.pcard h3,.pcard p,.pcard .more{position:relative;z-index:1}.pcard::before{content:"";z-index:0;position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.4),transparent 55%);pointer-events:none}
+.band{background:linear-gradient(120deg,#FFB674 0%,#F98B3B 50%,#EC6F1E 100%)}
+.quote,.journey{background:linear-gradient(140deg,#4FE0EB 0%,#00B9C8 55%,#008FA1 100%)}
+.facts{background:linear-gradient(180deg,#F7FDFE,#E3F7FA)}
+.viewer,section[style*="teal-xl"]{background:linear-gradient(180deg,#F2FBFC 0%,#DDF6F9 100%)!important}
+.pl::after{height:7px;background:var(--g-teal)}.pl:nth-child(2)::after{background:var(--g-or)}
+.pl{background:linear-gradient(180deg,#fff 60%,#F2FBFC)}
+.tile{background:linear-gradient(180deg,#fff,#F2FBFC)}
+.mono{background:var(--g-teal)}.star:nth-child(2) .mono,.star:nth-child(4) .mono{background:var(--g-or)}
+.hero{background:radial-gradient(ellipse 55% 70% at 74% 40%,#8CF0F8 0%,rgba(140,240,248,0) 62%),radial-gradient(ellipse 50% 60% at 8% 100%,rgba(249,139,59,.35) 0%,rgba(249,139,59,0) 60%),linear-gradient(160deg,#27D0DD 0%,#00B3C3 45%,#008CA0 100%)}
+.phero{background:radial-gradient(ellipse 50% 90% at 88% 20%,#8CF0F8 0%,rgba(140,240,248,0) 65%),radial-gradient(ellipse 45% 70% at 0% 100%,rgba(249,139,59,.32) 0%,rgba(249,139,59,0) 60%),linear-gradient(160deg,#27D0DD,#008CA0)}
+footer{background:radial-gradient(ellipse 50% 80% at 100% 0%,rgba(249,139,59,.35),rgba(249,139,59,0) 60%),linear-gradient(165deg,#27D0DD,#008CA0)}
+.menu{background:linear-gradient(160deg,#27D0DD,#0094A6)}
+.datebar{background:linear-gradient(90deg,#fff 0%,#F2FBFC 60%,#FFF1E5 100%)}
+.soon{display:inline-block;margin-top:18px;padding:9px 16px;border-radius:99px;background:var(--g-or);font-weight:600;font-size:.9rem}
+
+em.eco{font-style:normal;color:#fff;background:linear-gradient(transparent 80%,#F98B3B 80%,#F98B3B 94%,transparent 94%);padding:0 .04em}
+h1.display{font-size:clamp(2.1rem,4.1cqw,4.2rem)}
+.collage{position:relative;aspect-ratio:1/1;max-height:640px;justify-self:center;width:100%}
+.collage .ring{position:absolute;inset:-2%;width:104%;height:104%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.collage .ring{animation:none}}
+.collage .c{position:absolute;margin:0;overflow:hidden;box-shadow:0 30px 60px -28px rgba(0,60,70,.7);border:4px solid rgba(255,255,255,.9)}
+.collage .c img{width:100%;height:100%;object-fit:cover}
+.collage .c1{left:8%;top:6%;width:62%;height:50%;border-radius:36px 36px 120px 36px}
+.collage .c2{right:2%;top:30%;width:44%;height:42%;border-radius:120px 36px 36px 36px}
+.collage .c3{left:20%;bottom:2%;width:52%;height:36%;border-radius:36px 120px 36px 36px}
+.chip{position:absolute;padding:10px 18px;border-radius:99px;font-weight:600;font-size:.92rem;background:#fff;color:#0C2F38;box-shadow:0 14px 30px -12px rgba(0,60,70,.55);z-index:2}
+.chip.c-a{left:0;top:48%;background:linear-gradient(135deg,#F98B3B,#E4701F);color:#fff}
+.chip.c-b{right:6%;top:12%}
+.chip.c-c{right:0;bottom:12%}
+@container dev (max-width:900px){.collage{max-width:420px;margin-top:14px}.chip{font-size:.78rem;padding:8px 13px}}
+.hh{background:linear-gradient(180deg,#F2FBFC,#DDF6F9)}
+.hhg{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4cqw,64px);align-items:center}
+.hhg .vpanel{min-height:clamp(420px,46cqw,620px)}
+@container dev (max-width:900px){.hhg{grid-template-columns:1fr}}
+.hhl .names{margin-top:0}
+.hhl .names span{background:linear-gradient(135deg,#F2812D,#D9600F);color:#fff;font-weight:600;padding:10px 18px;box-shadow:0 10px 22px -12px rgba(217,96,15,.9)}
+
+.tm{background:#fff;overflow:hidden}
+.tmh{text-align:center;margin-bottom:clamp(30px,4cqw,56px)}
+.car{max-width:860px;margin-inline:auto}
+.cview{overflow:hidden;border-radius:8px}
+.ctrack{display:flex;transition:transform .7s var(--ease)}
+.slide{flex:0 0 100%;padding:0 6px 10px;display:flex;flex-direction:column;align-items:center}
+.bub{position:relative;background:linear-gradient(145deg,#E9FAFC,#CFF3F7);border-radius:32px;padding:clamp(60px,6cqw,76px) clamp(24px,4cqw,56px) clamp(26px,3cqw,40px);width:100%;box-shadow:0 30px 60px -36px rgba(0,120,135,.55)}
+.bub::before{content:"\201C";position:absolute;left:clamp(20px,3cqw,40px);top:6px;font-family:var(--serif);font-weight:800;font-size:clamp(5rem,9cqw,7.5rem);line-height:1;background:linear-gradient(135deg,#F98B3B,#E4701F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bub::after{content:"";position:absolute;left:clamp(40px,6cqw,84px);bottom:-18px;width:36px;height:36px;background:#CFF3F7;transform:rotate(45deg);border-radius:0 0 8px 0}
+.bub p{font-size:clamp(1rem,1.25cqw,1.18rem);line-height:1.7;color:var(--ink);position:relative}
+.bub p+p{margin-top:.8em}
+.who2{display:flex;align-items:center;gap:14px;align-self:flex-start;margin:34px 0 0 clamp(24px,5cqw,70px)}
+.av{width:58px;height:58px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.25rem;color:#fff;background:var(--g-teal);overflow:hidden;border:3px solid #fff;box-shadow:0 8px 20px -8px rgba(0,100,115,.6)}
+.av.or{background:var(--g-or)}.av img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.who2 b{display:block;font-size:1.05rem}.who2 small{display:block;color:var(--muted);line-height:1.35;max-width:28em;margin-top:2px}
+.cnav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:30px}
+.cnav button{width:48px;height:48px;border-radius:50%;background:var(--g-or);font-size:1.3rem;font-weight:600;color:#0C2F38;transition:transform .3s var(--ease)}
+.cnav button:hover{transform:scale(1.08)}
+.dots{display:flex;gap:8px}.dots i{width:9px;height:9px;border-radius:99px;background:#BFE5EA;transition:all .4s var(--ease);cursor:pointer}.dots i.on{width:28px;background:var(--teal)}
+
+.phero .wrap{text-align:center}.phero h1{margin-inline:auto;max-width:15em}.phero .lead{margin-inline:auto}
+.find{margin-inline:auto}
+#p-hall .hall{margin-top:32px}
+.logos{max-width:760px;margin-inline:auto}
+
+.ebody{max-width:62em;margin:clamp(26px,4cqw,48px) auto 0}.ebody p{line-height:1.75;font-size:1.06rem;margin-bottom:1.1em;color:var(--ink)}
+.estats{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:30px 0 10px}
+.estats div{min-width:170px;text-align:center;padding:20px 26px;border-radius:24px;background:linear-gradient(145deg,#E9FAFC,#CFF3F7)}
+.estats b{display:block;font-family:var(--serif);font-weight:600;font-size:2.8rem;line-height:1;background:var(--g-teal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.estats span{display:block;margin-top:6px;font-size:.9rem;color:var(--muted)}
+.cty{display:block;color:var(--teal-t);font-weight:600;font-size:.85rem;margin-top:-6px}
+/* menu e rodapé brancos */
+.nav:not(.sc) .links a{color:#fff;font-weight:500}.nav:not(.sc) .links a.on{color:var(--ink)}
+.nav:not(.sc) .links .pill{background:rgba(255,255,255,.92)}
+footer,footer a,footer h5,footer .lead,footer .end{color:#fff}
+footer .end{border-top-color:rgba(255,255,255,.35)}
+.links a:focus-visible{outline:none}.links a:focus-visible::after{display:none}
+
+/* turquesa um pouco mais escuro + textos brancos nas seções iniciais */
+.hero{background:radial-gradient(ellipse 55% 70% at 74% 40%,rgba(120,235,245,.55) 0%,rgba(120,235,245,0) 62%),radial-gradient(ellipse 50% 60% at 8% 100%,rgba(249,139,59,.30) 0%,rgba(249,139,59,0) 60%),linear-gradient(160deg,#0FB1C3 0%,#00979C 0%,#009AAE 48%,#007488 100%)}
+.phero{background:radial-gradient(ellipse 50% 90% at 88% 20%,rgba(120,235,245,.45) 0%,rgba(120,235,245,0) 65%),radial-gradient(ellipse 45% 70% at 0% 100%,rgba(249,139,59,.28) 0%,rgba(249,139,59,0) 60%),linear-gradient(160deg,#0FB1C3,#007488)}
+footer{background:radial-gradient(ellipse 50% 80% at 100% 0%,rgba(249,139,59,.32),rgba(249,139,59,0) 60%),linear-gradient(165deg,#0FB1C3,#007488)}
+.menu{background:linear-gradient(160deg,#0FB1C3,#007488)}
+.hero h1,.phero h1,.phero .lead,.hero .lead,.phero .kick{color:#fff}
+.hero h1,.phero h1{text-shadow:0 2px 24px rgba(0,70,85,.28)}
+.hero .btn.gh{border-color:#fff;color:#fff}.hero .btn.gh:hover{background:#fff;color:var(--ink)}
+.hero .grid{opacity:.16}
+.hero .btn.or,.phero .btn.or{color:#0C2F38}
+/* faixa de números */
+.facts{background:linear-gradient(180deg,#F7FDFE,#E3F7FA);padding-block:clamp(34px,5cqw,60px)}
+.facts .wrap{gap:clamp(14px,2cqw,26px)}
+.fact{position:relative;display:flex;flex-direction:column;gap:6px;padding:clamp(20px,2.4cqw,30px);border-radius:26px;background:#fff;border:1.5px solid var(--line);box-shadow:0 20px 40px -30px rgba(0,120,135,.5);transition:transform .45s var(--ease),box-shadow .35s,border-color .3s;overflow:hidden}
+.fact::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(0,185,200,.18),transparent 70%)}
+.fact:hover{transform:translateY(-6px);border-color:var(--teal);box-shadow:0 30px 50px -28px rgba(0,140,155,.6)}
+.fi{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--g-teal);color:#fff;margin-bottom:8px;box-shadow:0 10px 22px -10px rgba(0,140,155,.8)}
+.fact:nth-child(even) .fi{background:var(--g-or);box-shadow:0 10px 22px -10px rgba(228,112,31,.8)}
+.fi svg{width:24px;height:24px}
+.fact b{font-size:clamp(2.4rem,4cqw,3.8rem)}
+.fact span{margin-top:4px;max-width:none}
+.fact em{font-style:normal;margin-top:auto;padding-top:12px;font-weight:600;font-size:.9rem;color:var(--teal-t);opacity:.85;transition:transform .3s var(--ease)}
+.fact:hover em{transform:translateX(4px)}
+
+.pcard .pic{position:absolute;top:26px;right:28px;width:clamp(76px,8cqw,112px);height:clamp(76px,8cqw,112px);border-radius:30px;display:grid;place-items:center;background:rgba(255,255,255,.32);border:1.5px solid rgba(255,255,255,.7);color:#fff;backdrop-filter:blur(6px);box-shadow:0 18px 34px -18px rgba(0,60,70,.6);transition:transform .6s var(--ease)}
+.pcard:hover .pic{transform:rotate(-6deg) scale(1.06)}
+.pcard .pic svg{width:56%;height:56%}
+.pcard .no{display:none}
+
+.hhg{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.hhl{display:flex;flex-direction:column;align-items:center;max-width:820px}
+.hhl .lead{margin-inline:auto}
+.hhl .names{justify-content:center;margin-top:22px}
+.hhg .vpanel{width:min(920px,100%);min-height:clamp(420px,52cqw,640px)}
+.hhg .vpanel .hud{left:50%;transform:translateX(-50%);color:#fff}.hhg .vpanel .hud2{color:#fff}
+.hhl .btn{margin-top:26px!important}
+
+.star{align-items:center;text-align:center}
+.star .btn{align-self:center!important}
+.cty{display:flex!important;align-items:center;justify-content:center;gap:8px;margin-top:-4px!important}
+.flag{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 1.5px rgba(12,47,56,.12)}
+.star h3{min-height:2.3em;display:flex;align-items:center;justify-content:center}
+@container dev (max-width:760px){.sob figure{grid-column:1/3!important;grid-row:auto/span 2!important}}
+
+.drawer .sheet{max-height:86%;overflow:auto;border-radius:28px 28px 0 0}
+.shh{display:flex;align-items:center;gap:18px;margin-bottom:18px}.shh .mono{width:76px;height:76px;font-size:1.9rem;flex:none;overflow:hidden}
+.shh h3{margin:4px 0 0!important}
+#dbody .cv{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-t);margin-bottom:10px}
+#dbody h5{font-size:1.05rem;margin:16px 0 6px}
+#dbody p{line-height:1.65;margin-bottom:.8em;color:var(--ink)}
+#dbody ul{padding-left:1.2em;display:grid;gap:7px}#dbody li{line-height:1.55;color:var(--ink)}
+.hall3{grid-template-columns:repeat(3,1fr)}
+.hall5{grid-template-columns:repeat(3,1fr)}
+@container dev (max-width:900px){.hall3,.hall5{grid-template-columns:1fr 1fr}}
+@container dev (max-width:520px){.hall3,.hall5{grid-template-columns:1fr}}
+
+.vwrap{max-width:62em;margin:clamp(26px,4cqw,48px) auto 0}
+.vid{position:relative;border-radius:28px;overflow:hidden;background:#0C2F38;box-shadow:0 40px 70px -40px rgba(0,100,115,.65)}
+.vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.vid:hover img{transform:scale(1.04)}
+.v169{aspect-ratio:16/9;width:100%}.v916{aspect-ratio:9/16;width:340px;max-width:100%}
+.vshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,60,75,.15),rgba(0,60,75,.6))}
+.vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--g-or);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 12px rgba(255,255,255,.25),0 20px 40px -12px rgba(0,0,0,.5);transition:transform .4s var(--ease)}
+.vplay svg{width:34px;height:34px;margin-left:4px}.vid:hover .vplay{transform:translate(-50%,-50%) scale(1.08)}
+.vtag{position:absolute;left:16px;bottom:16px;right:16px;display:flex;flex-direction:column;gap:2px;color:#fff}
+.vtag b{font-size:.95rem}.vtag i{font-style:normal;font-size:.8rem;opacity:.85}
+.hv{background:#fff}.hvg{display:grid;grid-template-columns:340px 1fr;gap:clamp(24px,6cqw,90px);align-items:center;justify-content:center}
+.vwrap916{display:flex;justify-content:center}
+@container dev (max-width:820px){.hvg{grid-template-columns:1fr;text-align:center}.hvt .acts{justify-content:center}}
+
+.hall5{display:flex!important;flex-wrap:wrap;justify-content:center;gap:clamp(14px,2cqw,26px)}
+.hall5 .star{flex:0 0 calc((100% - 2*clamp(14px,2cqw,26px))/3)}
+@container dev (max-width:900px){.hall5 .star{flex-basis:calc((100% - clamp(14px,2cqw,26px))/2)}}
+@container dev (max-width:520px){.hall5 .star{flex-basis:100%}}
+.mini{font-size:.9rem;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;text-align:center;margin:2px 0 8px}
+.tile .fi,.pillars .fi,.pl .fi{margin-bottom:14px}
+.tile:nth-child(even) .fi,.pillars>div:nth-child(2) .fi,.pl:nth-child(2) .fi{background:var(--g-or);box-shadow:0 10px 22px -10px rgba(228,112,31,.8)}
+.tile:hover .fi,.pl:hover .fi{transform:rotate(-6deg) scale(1.06)}.fi{transition:transform .5s var(--ease)}
+.pillars>div{text-align:center}.pillars .fi,.pl .fi{margin-inline:auto}.pl{text-align:center}
+.journey{text-align:center}
+.journey{text-align:center;padding:clamp(30px,4.5cqw,56px) clamp(18px,3cqw,44px)}
+.jsub{margin:8px auto 0;max-width:36em;opacity:.9}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);margin-top:clamp(28px,4cqw,50px)}
+.flow li{position:relative;padding:0 8px}
+.flow li::before,.flow li::after{content:"";position:absolute;top:36px;left:calc(50% + 40px);width:calc(100% - 80px);height:4px;border-radius:4px}
+.flow li::before{background:rgba(255,255,255,.4)}
+.flow li::after{background:linear-gradient(90deg,#FFB674,#F98B3B);transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease);transition-delay:calc(var(--i)*.55s + .3s)}
+.journey.in .flow li::after{transform:scaleX(1)}
+.flow li:last-child::before,.flow li:last-child::after{display:none}
+.nd{position:relative;width:72px;height:72px;border-radius:50%;background:#fff;color:var(--teal-t);display:grid;place-items:center;margin:0 auto 14px;z-index:2;box-shadow:0 14px 28px -12px rgba(0,60,75,.6);transition:transform .45s var(--ease)}
+.nd svg{width:32px;height:32px}
+.nd em{position:absolute;top:-4px;right:-4px;width:26px;height:26px;border-radius:50%;background:var(--g-or);color:#fff;font-style:normal;font-size:.78rem;font-weight:600;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+.flow li:hover .nd{transform:translateY(-4px) scale(1.06)}
+.flow li:last-child .nd{background:var(--g-or);color:#fff}.flow li:last-child .nd em{background:#fff;color:var(--orange-d);box-shadow:none}
+.flow b{display:block;font-weight:600;line-height:1.3;font-size:.98rem;color:var(--ink)}
+@container dev (max-width:820px){
+ .flow{grid-template-columns:1fr;max-width:340px;margin-inline:auto;text-align:left}
+ .flow li{display:flex;align-items:center;gap:16px;padding:0 0 26px}
+ .nd{margin:0;flex:none}
+ .flow li::before,.flow li::after{top:72px;left:35px;width:4px;height:calc(100% - 72px)}
+ .flow li::after{transform:scaleY(0);transform-origin:top}
+ .journey.in .flow li::after{transform:scaleY(1)}
+}
+
+.cview{overflow:hidden;padding:10px 24px 46px;margin:-10px -24px -36px}
+.bub{background:linear-gradient(180deg,#EAFAFD 0%,#D5F4F8 100%)!important}
+.bub::after{left:50%!important;bottom:-22px!important;width:0!important;height:0!important;transform:translateX(-50%)!important;background:none!important;border-radius:0!important;border-left:22px solid transparent;border-right:22px solid transparent;border-top:24px solid #D5F4F8}
+.who2{align-self:center!important;flex-direction:column;text-align:center;margin:40px 0 0!important;gap:10px}
+.who2 small{margin-inline:auto}
+.av{width:68px;height:68px}
+.slide{opacity:0;transition:opacity .6s}.slide.on{opacity:1}
+.std{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:99px;background:var(--g-or);color:#fff!important;font-weight:600;font-size:.85rem!important;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 12px 24px -12px rgba(228,112,31,.8)}
+.std::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff}
+.dtl.big{gap:12px}.dtl.big .std{margin-bottom:6px}
+.dtl .std.sm{padding:6px 12px;font-size:.72rem!important;align-self:flex-start}
+.datebar .dtl{flex-direction:column;align-items:flex-start;gap:6px}
+.datebar .dtl>b{display:inline}
+.ctrack{align-items:flex-start}.cview{transition:height .6s var(--ease)}
+.aps{padding-block:clamp(40px,6cqw,72px);background:linear-gradient(180deg,#fff,#F2FBFC)}
+.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mqt{display:flex;gap:22px;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .mqt{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mqt{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.ap{display:inline-flex;align-items:center;gap:14px;padding:22px 40px;border-radius:22px;background:#fff;border:1.5px solid var(--line);font-family:var(--serif);font-weight:600;font-size:1.5rem;color:var(--muted);white-space:nowrap;box-shadow:0 14px 30px -24px rgba(0,120,135,.5)}
+.ap i{width:12px;height:12px;border-radius:50%;background:var(--g-or)}
+.fact::after{display:none}
+.fact{box-shadow:0 12px 28px -22px rgba(12,47,56,.28)}
+.fact:hover{box-shadow:0 20px 36px -24px rgba(12,47,56,.35)}
+.facts{background:linear-gradient(180deg,#FBFEFF,#F2FBFC)}
+
+@container dev (max-width:900px){
+ .hero .wrap>div:first-child,.hero .acts{text-align:center;justify-content:center}
+ .hero .lead{margin-inline:auto}
+ .hero .acts{display:flex;flex-wrap:wrap}
+ .fact{align-items:center;text-align:center}
+ .fact span{margin-inline:auto}
+ .datebar .wrap{text-align:center;justify-items:center}
+ .datebar .dtl{align-items:center}
+ .datebar .dtl span{text-align:center}
+ .eco .head,.vtext,.p3 .two,.vtext .range{text-align:center;justify-items:center}
+ .eco .head .lead,.vtext .lead,.p3 .lead{margin-inline:auto}
+ .vtext{align-items:center}
+ .range{width:100%}
+ .two>div,.two>h2{text-align:center}
+ .two .lead{margin-inline:auto}
+ .band{text-align:center;justify-items:center}.band h2{margin-inline:auto}.band .side{align-items:center}
+ .tile{text-align:center}.tile .fi{margin-inline:auto}
+ .pcard{align-items:center;text-align:center;padding-top:130px}
+ .pcard .pic{top:24px;right:auto;left:50%;transform:translateX(-50%)}
+ .pcard:hover .pic{transform:translateX(-50%) rotate(-6deg) scale(1.06)}
+ .pcard p{margin-inline:auto}
+ .price{text-align:center}.checks li{text-align:left}
+}
+@container dev (max-width:900px){
+ #p-academy .two>div{text-align:center}
+ #p-academy .checks{justify-content:center;width:fit-content;margin-inline:auto}
+ #p-academy .lead{margin-inline:auto}
+}
+</style>
+<style>
+@container dev (max-width:820px){
+ .hero .wrap>div:first-child,.hhl,.eco .head,.vtext,.tmh,.two>div,.phero .wrap,.band,.band .side,.datebar .wrap,.next,.hvt{text-align:center;align-items:center;justify-items:center}
+ .hero .acts,.hvt .acts{justify-content:center}
+ .hero h1,.hero .lead,.eco .lead,.vtext .lead,.two .lead,.hvt .lead,.band h2{margin-inline:auto}
+ .datebar .dtl,.next .dtl{align-items:center!important}
+ .dtl .std.sm{align-self:center!important}
+ .fact{align-items:center;text-align:center}.fact span{max-width:none}
+ .range{text-align:left}
+ .tile,.pl,.pillars>div{text-align:center}.tile .fi,.pillars .fi,.pl .fi{margin-inline:auto}
+ .pcard{align-items:center;text-align:center;justify-content:flex-start;padding-top:clamp(120px,34cqw,150px)}
+ .pcard .pic{top:24px;right:auto;left:50%;transform:translateX(-50%);width:84px;height:84px}
+ .pcard:hover .pic{transform:translateX(-50%) rotate(-6deg) scale(1.06)}
+ .pcard p{margin-inline:auto}
+ .band{justify-items:center}
+ .ebody,.ebody p{text-align:center}
+ .tabs{justify-content:center}
+ .kick{display:block;text-align:center}
+ .names{justify-content:center}
+ .checks{justify-items:center}.price{text-align:center}
+ footer .row{text-align:center;justify-items:center}
+}
+</style>
+<style>
+@container dev (max-width:820px){
+ footer .row>div{display:flex;flex-direction:column;align-items:center;text-align:center}
+ footer img{margin-inline:auto}
+ footer .end{justify-content:center;text-align:center;flex-direction:column;align-items:center}
+ footer a{text-align:center}
+}
+</style>
+<style>
+.menu{align-items:center}
+.menu .top{width:100%}
+.menu nav{margin-top:auto;width:100%;align-items:center;text-align:center}
+.menu nav a{font-size:clamp(1.5rem,7cqw,2rem)!important;width:100%;text-align:center;padding:16px 0!important;border-bottom:1px solid rgba(255,255,255,.35);color:#fff}
+.menu nav a:first-child{border-top:1px solid rgba(255,255,255,.35)}
+.menu .btn{align-self:center!important;margin-top:28px;margin-bottom:6px}
+</style>
+<style>
+.pcard{padding-top:clamp(150px,15cqw,200px);justify-content:flex-end}
+.pcard p{max-width:none}
+</style>
+<style>
+section{padding-block:clamp(40px,5.5cqw,76px)}
+.eco .head{margin-bottom:clamp(26px,3.4cqw,44px)}
+.pillars{margin-top:clamp(28px,4cqw,52px)}
+.tmh{margin-bottom:clamp(22px,3cqw,38px)}
+.hv{padding-block:clamp(30px,4cqw,56px)}
+.facts{padding-block:clamp(26px,3.6cqw,44px)}
+</style>
+<style>
+#tabs button[data-e="1"]{order:1}#tabs button[data-e="2"]{order:2}#tabs button[data-e="3"]{order:3}#tabs button[data-e="4"]{order:4}#tabs button[data-e="5"]{order:5}
+#tabs button[data-e="5"]{background:var(--g-or);color:#0C2F38;border-color:transparent;box-shadow:0 12px 26px -12px rgba(228,112,31,.85)}
+#tabs button[data-e="5"].on{background:linear-gradient(135deg,#F2812D,#D9600F);color:#fff;transform:translateY(-2px)}
+</style>
+<style>
+.ed.on:not(#e5){display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-areas:"head head" "vid body" "stats stats" "gal gal";gap:clamp(20px,3cqw,40px) clamp(24px,3.5cqw,52px);align-items:start}
+.ed:not(#e5)>.two{display:contents}
+.ed:not(#e5)>.two>div{grid-area:head;text-align:center;max-width:46em;margin-inline:auto}
+.ed:not(#e5)>.two>figure{display:none}
+.ed:not(#e5) .vwrap{grid-area:vid;margin:0;max-width:none;position:sticky;top:96px}
+.ed:not(#e5) .ebody{grid-area:body;margin:0;max-width:none;columns:1}
+.ed:not(#e5) .ebody p{font-size:1rem;line-height:1.7;margin-bottom:.9em}
+.ed:not(#e5) .estats{grid-area:stats;margin:0;gap:14px}
+.ed:not(#e5) .estats div{flex:1 1 180px;max-width:260px}
+.ed:not(#e5) .gal{grid-area:gal;margin:0!important;grid-auto-rows:clamp(90px,11cqw,170px)!important}
+#e2 .gal{display:none}
+#e3 .gal img{content:url(img/e3-rigo.jpg);object-position:50% 22%}
+@container dev (max-width:900px){.ed.on:not(#e5){grid-template-columns:1fr;grid-template-areas:"head" "vid" "body" "stats" "gal"}.ed:not(#e5) .vwrap{position:static}}
+</style>
+<style>
+.ed:not(#e5) .vwrap{position:static!important}
+.ed:not(#e5) .gal{position:relative;z-index:1}
+</style>
+<style>
+.ed.on:not(#e5){grid-template-areas:"head head" "trio body" "vid vid" "stats stats"!important}
+.ed:not(#e5) .gal{display:none!important}
+.trio{grid-area:trio;display:grid;gap:14px}
+.trio img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:24px;box-shadow:0 24px 44px -30px rgba(0,100,115,.6)}
+.ed:not(#e5) .vwrap{grid-area:vid;max-width:62em;margin-inline:auto;width:100%}
+#e5 .trio{display:none}
+@container dev (max-width:900px){.ed.on:not(#e5){grid-template-areas:"head" "trio" "body" "vid" "stats"!important}}
+</style>
+<style>
+.des{background:linear-gradient(180deg,#fff,#F2FBFC)}
+.dflow{max-width:1040px;margin-inline:auto;display:flex;flex-direction:column;align-items:center;gap:0}
+.dn{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:22px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;box-shadow:0 18px 36px -28px rgba(0,100,115,.5);max-width:420px;width:100%;transition:transform .4s var(--ease),border-color .3s}
+.dn:hover{transform:translateY(-4px);border-color:var(--teal)}
+.dn b{font-size:1.08rem;line-height:1.3}.dn small{color:var(--teal-t);font-size:.9rem;line-height:1.45}
+.dn .fi{margin:0 0 4px}.dn .fi.or{background:var(--g-or)}
+.da{width:3px;height:34px;background:linear-gradient(180deg,#00B9C8,#F98B3B);border-radius:3px;position:relative;margin:0 auto}
+.da::after{content:"";position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);border:7px solid transparent;border-top-color:#F98B3B;border-bottom:0}
+.d3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:100%;align-items:stretch}
+.d3 .dn{max-width:none}
+.dres{background:linear-gradient(135deg,#FFE9D8,#FFD2AE);border:1.5px solid #F98B3B;border-radius:28px;padding:clamp(24px,3.5cqw,40px);text-align:center;max-width:760px;width:100%;box-shadow:0 26px 50px -34px rgba(228,112,31,.7)}
+.dres b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,3.4cqw,2.8rem);color:#D9600F;letter-spacing:-.03em;line-height:1.05}
+.dres strong{display:block;margin:8px 0 12px;font-size:1.1rem;color:#0C2F38}
+.dres p{line-height:1.6;color:var(--ink)}
+@container dev (max-width:820px){.d3{grid-template-columns:1fr}}
+</style>
+<style>
+.mk{background:linear-gradient(135deg,#FFB674,#F98B3B 55%,#E4701F)}
+.mk .display{color:#fff}.eco2{font-style:normal;text-transform:uppercase;letter-spacing:-.02em}
+.mkg{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.8cqw,22px);align-items:stretch}
+.mkc{border-radius:44px 44px 36px 36px;background:linear-gradient(180deg,#fff 0,#fff 62px,#00A9BA 62px,#007A8C 100%);padding:0 18px 26px;text-align:center;box-shadow:0 30px 50px -34px rgba(0,60,75,.7);overflow:hidden}
+.mkc h3{height:62px;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.25rem;color:#007488;text-transform:uppercase;letter-spacing:-.01em}
+.mkc ul{list-style:none;display:grid;gap:10px;padding-top:18px}
+.mkc li{color:#fff;font-weight:600;font-size:.98rem;line-height:1.3;padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.22)}
+.mkc li:last-child{border-bottom:0}
+@container dev (max-width:900px){.mkg{grid-template-columns:1fr 1fr}}
+@container dev (max-width:520px){.mkg{grid-template-columns:1fr}}
+</style>
+<style>
+#p-patrocinadores .logos{display:none!important}
+</style>
+<style>
+.mkg{display:none!important}
+.mk:not(.mkp){padding-bottom:0}.mk:not(.mkp) .tmh{margin-bottom:0}
+.mkp{padding-top:0}
+.mkp .wrap{padding-top:clamp(30px,4cqw,56px)}
+.mkimgs{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.6cqw,22px);align-items:start}
+.mkimgs img{width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(0,60,75,.25))}
+.mkpat{margin-bottom:36px;background:linear-gradient(135deg,#FFB674,#F98B3B 55%,#E4701F);padding:clamp(20px,3cqw,40px);border-radius:36px}
+@container dev (max-width:900px){.mkimgs{grid-template-columns:1fr 1fr}}
+@container dev (max-width:520px){.mkimgs{grid-template-columns:1fr;max-width:340px;margin-inline:auto}}
+</style>
+<style>
+.journey{background:linear-gradient(140deg,#0FB1C3 0%,#009AAE 50%,#007488 100%)!important;color:#fff}
+.journey h3,.journey .jsub,.flow b{color:#fff!important}
+.journey .jsub{opacity:.92}
+</style>
+<style>
+#p-sobre figure.ph{display:none!important}
+</style>
+<style>
+#p-patrocinadores .mkpat,#p-patrocinadores .mkg{display:none!important}
+#p-patrocinadores .logos{display:grid!important}
+</style>
+<style>
+.price .after{margin-top:12px;padding:12px 16px;border-radius:16px;background:var(--orange-l);color:#0C2F38;font-size:.95rem;line-height:1.45;border:1px solid #F9B98A}
+.price .after b{color:#D9600F}
+</style>
+<style>
+.fact{align-items:center;text-align:center}
+.fact .fi{margin-inline:auto}
+.fact span,.fact em{text-align:center;margin-inline:auto}
+</style>
+<style>
+#p-home .mk{display:none!important}
+.pts{background:linear-gradient(135deg,#0FB1C3,#009AAE 55%,#007488)!important}
+.pts .kick{color:#fff}
+.pts .ap{background:rgba(255,255,255,.96);color:#0C2F38}
+.mqr{animation-direction:reverse!important}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.aps:not(.pts) .ap').forEach(function(e){e.lastChild.textContent=e.lastChild.textContent.replace('Grils','Girls')});var m=document.querySelector('.aps:not(.pts) .mq');if(m)m.setAttribute('aria-label','Apoiadores: Curvy Girls e ABTE')});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.pts'),v=document.querySelector('.p3');if(p&&v)v.after(p)});
+</script>
+<style>
+.pts1{display:none!important}
+</style>
+<style>
+#p-home.on{display:flex;flex-direction:column}
+#p-home .viewer{order:1}
+#p-home .viewer~*{order:2}
+#p-home .viewer~.aps:not(.pts){order:1}
+</style>
+<style>
+.collage .c2{width:54%;height:31%;top:26%;right:0;border-radius:90px 28px 28px 28px;border-color:#fff}
+.collage .c2 img{object-fit:cover}
+.ap.lg{padding:18px 34px;min-width:150px;justify-content:center}
+.ap.lg img{height:54px;width:auto;display:block}
+.aps:not(.pts) .ap.lg{background:linear-gradient(135deg,#0FB1C3,#007488);border-color:transparent}
+.aps:not(.pts) .ap.lg img{height:56px}
+.pts .ap.lg{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35)}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var M={'abte':'img/logo-abte.png','curvy girls':'img/logo-curvy.png','curvy grils':'img/logo-curvy.png','spinal technology':'img/logo-spinal.png','backscnr':'img/logo-backscnr.png'};document.querySelectorAll('.mqt .ap').forEach(function(e){var t=e.textContent.trim(),k=t.toLowerCase();if(M[k]){e.innerHTML='<img src="'+M[k]+'" alt="'+t+'">';e.classList.add('lg')}})});
+</script>
+<style>
+.vf{margin:0}.vf video{width:100%;display:block;border-radius:28px;background:#0C2F38;box-shadow:0 40px 70px -40px rgba(0,100,115,.65)}
+.vf figcaption{text-align:center;margin-top:14px;font-weight:600;font-size:1.02rem;color:var(--ink)}
+.ap.lg img[src$="logo-curvy.png"]{height:78px}
+.av img{object-position:50% 40%}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var V={e1:['video/edicao-1-sanja.mp4','Depoimento da Dra. Sanja Schreiber','img/poster-e1.jpg'],e3:['video/edicao-3.mp4','Confira um pouco do que foi a nossa terceira edição','img/poster-e3.jpg']};
+Object.keys(V).forEach(function(k){var w=document.querySelector('#'+k+' .vwrap');if(!w)return;var v=V[k];w.innerHTML='<figure class="vf"><video controls preload="metadata" playsinline poster="'+v[2]+'"><source src="'+v[0]+'" type="video/mp4"></video><figcaption>'+v[1]+'</figcaption></figure>'});
+var w2=document.querySelector('#e2 .vwrap');if(w2)w2.style.display='none';
+var P={'Dr. Manuel Rigo':'img/depo-rigo.jpg','Dra. Sanja Schreiber':'img/depo-sanja.jpg','Dr. René Castelein':'img/depo-rene.jpg','Bruna Pacheco':'img/depo-bruna.jpg','Aline Granato':'img/depo-aline.jpg','Patricia Baracat':'img/depo-patricia.jpg'};
+document.querySelectorAll('.slide').forEach(function(s){var n=s.querySelector('.who2 b'),a=s.querySelector('.av');if(n&&a&&P[n.textContent.trim()]){a.innerHTML='<img src="'+P[n.textContent.trim()]+'" alt="'+n.textContent.trim()+'">'}});
+});
+</script>
+<style>
+.collage .c3{top:53%!important;bottom:auto!important;left:14%!important;width:60%!important;height:42%!important}
+.collage .c2{top:27%!important}
+.chip.c-c{bottom:8%!important}
+</style>
+<style>
+@container dev (max-width:900px){.chip.c-a{top:38%!important;left:2%!important}}
+</style>
+<style>
+.chip.c-b{top:21%!important}
+</style>
+<style>
+@container dev (max-width:820px){
+ .hero .acts{flex-direction:column;align-items:center;gap:14px}
+ .hero .acts .btn{width:min(100%,320px);justify-content:center;white-space:normal;text-align:center}
+}
+</style>
+<style>
+footer a.soc{display:flex;align-items:center;gap:10px;padding:7px 0}
+footer a.soc svg{width:20px;height:20px;flex:none}
+footer .loc{display:block;padding:7px 0;font-weight:500}
+@container dev (max-width:820px){footer a.soc{justify-content:center}}
+</style>
+<style>
+.tile{text-align:center}
+.tile .fi{margin-inline:auto}
+.tile h3,.tile p{margin-inline:auto}
+</style>
+<style>
+.mono.ph img.pf{object-position:50% 38%}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/cur-patricia.jpg';
+var card=document.querySelector('#curadoria .star[data-n="Dra. Patrícia Baracat"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="Dra. Patrícia Baracat">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<style>
+.mono.ph{box-shadow:0 0 0 3px var(--teal-l)}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/cur-tulio.jpg',nm='Dr. Túlio Rangel';
+var card=document.querySelector('#curadoria .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/cur-aline.jpg',nm='Dra. Aline Granato';
+var card=document.querySelector('#curadoria .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/cur-olavo.jpg',nm='Dr. Olavo Letaif';
+var card=document.querySelector('#curadoria .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/cur-alberto.jpg',nm='Dr. Alberto Gotfryd';
+var card=document.querySelector('#curadoria .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/com-vitoria.jpg',nm='Vitória Lima';
+var card=document.querySelector('#comissao .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/com-priscilla.jpg',nm='Priscilla Almeida';
+var card=document.querySelector('#comissao .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var src='img/com-fabiola.jpg',nm='Fabiola Gomes';
+var card=document.querySelector('#comissao .star[data-n="'+nm+'"]');
+if(card){var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 38%;border-radius:50%">'})}
+});
+</script>
+<style>
+.v916v{width:340px;max-width:100%;margin:0}
+.v916v video{aspect-ratio:9/16;object-fit:cover}
+.v916v{border-radius:28px}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var H={'Dra. Sabrina Donzelli':'img/hall-sabrina.jpg','Dra. Sanja Schreiber':'img/hall-sanja.jpg','Dr. René Castelein':'img/hall-rene.jpg'};
+Object.keys(H).forEach(function(nm){
+var card=document.querySelector('#hall .star[data-n="'+nm+'"]');if(!card)return;var src=H[nm];
+var m=card.querySelector('.mono');if(m){m.classList.add('ph');m.innerHTML='<img class="pf" src="'+src+'" alt="'+nm+'" style="object-position:50% 50%">'}
+card.addEventListener('click',function(){var dm=document.getElementById('dm');if(dm)dm.innerHTML='<img src="'+src+'" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:50%">'})
+});
+});
+</script>
+<style>
+@container dev (max-width:820px){
+ .two:has(+.gal){text-align:center;justify-items:center}
+ .two:has(+.gal) h2,.two:has(+.gal) .lead{text-align:center;margin-inline:auto}
+}
+</style>
+<style>
+.d3 .da-m{display:none}
+.d3.stk{gap:0!important}
+.d3.stk .da-m{display:block}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var d3=document.querySelector('.dflow .d3'),da=document.querySelector('.dflow > .da');if(!d3||!da)return;
+var ns=d3.querySelectorAll(':scope > .dn');
+for(var i=0;i<ns.length-1;i++){var s=da.cloneNode(true);s.classList.add('da-m');ns[i].insertAdjacentElement('afterend',s)}
+function chk(){var a=d3.querySelectorAll(':scope > .dn');if(a.length<2||!d3.offsetParent)return;var r1=a[0].getBoundingClientRect(),r2=a[1].getBoundingClientRect();d3.classList.toggle('stk',r2.top>=r1.bottom-2)}
+chk();addEventListener('resize',chk);if(window.ResizeObserver)new ResizeObserver(chk).observe(d3);
+document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){setTimeout(chk,620)})});
+});
+</script>
+<style>
+@container dev (max-width:820px){
+ .gal .g2{grid-column:1/-1!important;grid-row:auto!important;aspect-ratio:4/3;height:auto!important;width:100%}
+}
+</style>
+<style>
+@container dev (max-width:820px){
+ .checks li{max-width:min(100%,20em);margin-inline:auto;justify-content:center;text-align:center}
+}
+</style>
+<style>
+@container dev (max-width:820px){
+ .checks li{text-align:center;justify-content:center}
+}
+</style>
+<style>
+/* v3.67 ligacoes do fluxo Desafio */
+.d3 .da-m{display:none!important}
+.d3.stk{gap:18px!important}
+.da.fk{width:100%;height:56px;background:none;border-radius:0;margin:0;position:relative}
+.da.fk::after{display:none}
+.fk i{position:absolute;display:block;width:3px;transform:translateX(-50%)}
+.fk i::after{display:none}
+.fk .st{left:50%}
+.fk .bar{height:3px;transform:none;width:auto;left:calc(16.667% - 6px);right:calc(16.667% - 6px);top:calc(50% - 1.5px);background:#7DA486}
+.fk .dr.l{left:calc(16.667% - 6px)}.fk .dr.m{left:50%}.fk .dr.r{left:calc(83.333% + 6px)}
+.fk.out .st{top:0;height:50%;background:linear-gradient(#00B9C8,#7DA486)}
+.fk.out .dr{top:50%;bottom:0;background:linear-gradient(#7DA486,#F98B3B)}
+.fk.out .dr::after{content:"";display:block;position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);border:7px solid transparent;border-top-color:#F98B3B;border-bottom:0}
+.fk.in .dr{top:0;bottom:50%;background:linear-gradient(#00B9C8,#7DA486)}
+.fk.in .st{top:50%;bottom:0;background:linear-gradient(#7DA486,#F98B3B)}
+.fk.in .st::after{content:"";display:block;position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);border:7px solid transparent;border-top-color:#F98B3B;border-bottom:0}
+@container dev (max-width:820px){
+ .d3{position:relative;padding-left:34px}
+ .d3::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:3px;background:#7DA486;border-radius:3px}
+ .d3>.dn{position:relative}
+ .d3>.dn::before{content:"";position:absolute;left:-24px;top:50%;width:18px;height:3px;margin-top:-1.5px;background:#7DA486}
+ .d3>.dn::after{content:"";position:absolute;left:-7px;top:50%;transform:translateY(-50%);border:7px solid transparent;border-left-color:#F98B3B;border-right:0}
+ .fk .dr.m,.fk .dr.r{display:none}
+ .fk .dr.l{left:11.5px}
+ .fk .bar{left:11.5px;right:50%}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var f=document.querySelector('.dflow');if(!f)return;
+var das=f.querySelectorAll(':scope > .da');if(das.length<3)return;
+var h='<i class="st"></i><i class="bar"></i><i class="dr l"></i><i class="dr m"></i><i class="dr r"></i>';
+[[das[1],'out'],[das[2],'in']].forEach(function(p){p[0].classList.add('fk',p[1]);p[0].innerHTML=h});
+});
+</script>
+<style>
+/* v3.68 ligacoes finas, sem verde */
+.fk .bar{height:3px!important;min-height:0!important;max-height:3px!important;background:#00B9C8!important;border-radius:3px!important}
+.fk.out .st,.fk.in .dr{background:#00B9C8!important}
+.fk.out .dr{background:#00B9C8!important}
+.fk.in .st{background:linear-gradient(#00B9C8,#F98B3B)!important}
+.fk i{border-radius:3px}
+@container dev (max-width:820px){
+ .d3::before{background:#00B9C8!important}
+ .d3>.dn::before{background:#00B9C8!important}
+}
+</style>
+<style>
+/* v3.69 ligacoes em SVG */
+.da.fk{height:44px!important;position:relative}
+.da.fk i{display:none!important}
+.da.fk svg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.d3::before{width:2px!important}
+.d3>.dn::before{height:2px!important;margin-top:-1px!important}
+</style>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg',T='#00B9C8',O='#F98B3B',R=9;
+function mk(tag,a){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);return e}
+function line(d){return mk('path',{d:d,fill:'none',stroke:T,'stroke-width':2,'stroke-linecap':'round','stroke-linejoin':'round'})}
+function head(x,y){return mk('path',{d:'M'+(x-5)+','+(y-7)+' L'+(x+5)+','+(y-7)+' L'+x+','+y+' Z',fill:O})}
+function draw(){
+var f=document.querySelector('.dflow');if(!f)return;
+var d3=f.querySelector('.d3');if(!d3)return;
+var ns=d3.querySelectorAll(':scope > .dn');if(ns.length<3)return;
+var fks=f.querySelectorAll(':scope > .da.fk');if(!fks.length)return;
+var fr=f.getBoundingClientRect();if(!fr.width)return;
+var r0=ns[0].getBoundingClientRect(),r1=ns[1].getBoundingClientRect();
+var stacked=r1.top>=r0.bottom-2;
+var xs=[].map.call(ns,function(n){var r=n.getBoundingClientRect();return r.left-fr.left+r.width/2});
+var RX=d3.getBoundingClientRect().left-fr.left+11;
+var cx=fr.width/2;
+fks.forEach(function(fk){
+var w=fr.width,h=fk.getBoundingClientRect().height||44,mid=h/2,out=fk.classList.contains('out');
+var svg=mk('svg',{width:w,height:h,viewBox:'0 0 '+w+' '+h});
+if(!stacked){
+ if(out){
+  svg.appendChild(line('M'+cx+',0 V'+(h-6)));
+  svg.appendChild(line('M'+cx+','+mid+' H'+(xs[0]+R)+' Q'+xs[0]+','+mid+' '+xs[0]+','+(mid+R)+' V'+(h-6)));
+  svg.appendChild(line('M'+cx+','+mid+' H'+(xs[2]-R)+' Q'+xs[2]+','+mid+' '+xs[2]+','+(mid+R)+' V'+(h-6)));
+  xs.forEach(function(x){svg.appendChild(head(x,h))});
+ }else{
+  svg.appendChild(line('M'+cx+',0 V'+(h-6)));
+  svg.appendChild(line('M'+xs[0]+',0 V'+(mid-R)+' Q'+xs[0]+','+mid+' '+(xs[0]+R)+','+mid+' H'+cx));
+  svg.appendChild(line('M'+xs[2]+',0 V'+(mid-R)+' Q'+xs[2]+','+mid+' '+(xs[2]-R)+','+mid+' H'+cx));
+  svg.appendChild(head(cx,h));
+ }
+}else{
+ if(out){
+  svg.appendChild(line('M'+cx+',0 V'+(mid-R)+' Q'+cx+','+mid+' '+(cx-R)+','+mid+' H'+(RX+R)+' Q'+RX+','+mid+' '+RX+','+(mid+R)+' V'+h));
+ }else{
+  svg.appendChild(line('M'+RX+',0 V'+(mid-R)+' Q'+RX+','+mid+' '+(RX+R)+','+mid+' H'+(cx-R)+' Q'+cx+','+mid+' '+cx+','+(mid+R)+' V'+(h-6)));
+  svg.appendChild(head(cx,h));
+ }
+}
+fk.innerHTML='';fk.appendChild(svg);
+});
+}
+function go(){try{draw()}catch(e){}}
+document.addEventListener('DOMContentLoaded',function(){
+go();setTimeout(go,300);setTimeout(go,1200);
+var f=document.querySelector('.dflow');
+if(f&&window.ResizeObserver){new ResizeObserver(go).observe(f)}
+window.addEventListener('resize',go);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);
+document.addEventListener('click',function(){setTimeout(go,650)});
+});
+})();
+</script>
+</head>
+<body>
+
+<div class="stage"><div class="device" id="dev">
+<div class="vp" id="vp">
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#home" aria-label="Scoliosis Day, início"><img class="w" src="logo-white.svg" alt=""><img class="c" src="logo-color.svg" alt="Scoliosis Day"></a>
+  <nav class="links" id="links" aria-label="Principal"><i class="pill"></i>
+    <a href="#sobre">O Scoliosis Day</a><a href="#experience">Experience</a><a href="#academy">Academy</a><a href="#hall">Hall de Estrelas</a><a href="#patrocinadores">Patrocinadores</a>
+  </nav>
+  <a class="btn or navcta" href="#academy" style="padding:12px 22px">Black Friday Academy</a>
+  <button class="burger" id="burger" aria-label="Abrir menu"><i></i></button>
+</div></header>
+
+<main>
+<!-- HOME -->
+<section class="page on" id="p-home" style="padding:0">
+  <div class="hero" id="hero">
+    <div class="grid"></div>
+    <div class="wrap">
+      <div>
+        <h1 class="display rv">O <em class="eco">ecossistema</em> internacional de ciência sobre escoliose.</h1>
+        <p class="lead rv" style="--d:.1s">Um ecossistema que une ciência, prática clínica, formação profissional e conhecimento de alto nível sobre deformidades da coluna vertebral.</p>
+        <div class="acts rv" style="--d:.2s">
+          <a class="btn or" href="#academy">Conhecer o Academy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn gh" href="#experience">Scoliosis Day Experience 2027</a>
+        </div>
+      </div>
+      <div class="collage rv" style="--d:.15s">
+        <svg class="ring" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="270" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="300" cy="300" r="225" fill="none" stroke="#F98B3B" stroke-width="3" stroke-linecap="round" stroke-dasharray="210 1210" transform="rotate(-70 300 300)"/></svg>
+        <figure class="c c1"><img src="img/e4-plenaria.jpg" alt="Plateia da 4ª edição" style="object-position:50% 40%"></figure>
+        <figure class="c c2"><img src="img/academy-hero.jpg" alt="Scoliosis Day Academy" style="object-position:35% 50%"></figure>
+        <figure class="c c3"><img src="img/hall-estrelas.jpg" alt="Convidados internacionais do Hall de Estrelas" style="object-position:50% 32%"></figure>
+        <span class="chip c-a">Experience</span><span class="chip c-b">Academy</span><span class="chip c-c">Hall de Estrelas</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="datebar"><div class="wrap"><div class="dtl"><span class="std sm">Save the date</span><b>28 e 29</b><span>de outubro<br>de 2027</span></div><p><strong>Scoliosis Day Experience, 5ª edição.</strong> Recife recebe de novo o encontro internacional que reúne ciência, tecnologia e cuidado multidisciplinar.</p><a class="btn or" href="#experience">Ver o programa científico →</a></div></div>
+  <div class="facts"><div class="wrap">
+    <a class="fact rv" href="#experience"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4"/></svg></i><b data-n="4">0</b><span>edições realizadas</span><em>Ver as edições →</em></a>
+    <a class="fact rv" style="--d:.08s" href="#sobre"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c3 .1 5 2.3 5 5.3"/></svg></i><b data-n="272">0</b><span>participantes na edição mais recente, contra 63 na primeira</span><em>Nossa história →</em></a>
+    <a class="fact rv" style="--d:.16s" href="#hall"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></i><b data-n="4">0</b><span>nomes internacionais no Hall de Estrelas</span><em>Conhecer o Hall →</em></a>
+    <a class="fact rv" style="--d:.24s" href="#experience"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></i><b>5ª</b><span>edição já marcada: 28 e 29 de outubro de 2027, em Recife</span><em>Ver Experience 2027 →</em></a>
+  </div></div>
+
+  <section class="eco"><div class="wrap">
+    <div class="head">
+      <h2 class="display rv">Um ecossistema para quem vive a escoliose todos os dias.</h2>
+      <p class="lead rv" style="--d:.1s">Do encontro presencial, em formato híbrido, à plataforma permanente de ensino: o conteúdo mais relevante da área, reunido em um só lugar.</p>
+    </div>
+    <div class="cards">
+      <a class="pcard a rv" href="#experience"><span class="pic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="15" r="6"/><path d="M12 40c0-7 5-12 12-12s12 5 12 12"/><circle cx="9" cy="22" r="4"/><circle cx="39" cy="22" r="4"/><path d="M2 38c0-4.5 3-7.5 7-7.5M46 38c0-4.5-3-7.5-7-7.5"/></svg></span><h3 class="display">Scoliosis Day Experience</h3><p>O encontro multidisciplinar que nasceu em Recife e reúne, a cada edição, especialistas internacionais, pesquisadores e profissionais de várias áreas.</p><span class="more">Conhecer o Experience →</span></a>
+      <a class="pcard b rv" href="#academy" style="--d:.1s"><span class="pic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10h13c3 0 5 2 5 5v23c0-3-2-4-5-4H6z"/><path d="M42 10H29c-3 0-5 2-5 5v23c0-3 2-4 5-4h13z"/><path d="M31 17l6 4-6 4z" fill="currentColor"/></svg></span><h3 class="display">Scoliosis Day Academy</h3><p>A plataforma digital permanente, com as gravações das edições, os pré-congressos e conteúdos de ciência aplicada à prática. Acesso por 24 meses e certificado.</p><span class="more">Ver o Academy →</span></a>
+    </div>
+    <div class="pillars">
+      <div class="rv"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/></svg></i><h4>Ciência de alto nível</h4><p>Conteúdo guiado por evidência, com especialistas de referência internacional na área.</p></div>
+      <div class="rv" style="--d:.08s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v6l-3-2h-4"/></svg></i><h4>Debate multidisciplinar</h4><p>Cirurgia de coluna, cirurgia torácica, endocrinologia e fisioterapia na mesma conversa.</p></div>
+      <div class="rv" style="--d:.16s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></i><h4>Alcance internacional</h4><p>Convidados de outros países e um formato híbrido que leva o conteúdo além de Recife.</p></div>
+    </div>
+  </div></section>
+
+  <section class="hv"><div class="wrap hvg">
+    <div class="vwrap916"><figure class="vf v916v rv"><video controls preload="metadata" playsinline poster="img/home-poster.jpg"><source src="video/home.mp4" type="video/mp4"></video></figure></div>
+    <div class="hvt"><span class="kick rv">Assista</span><h2 class="display rv" style="margin:12px 0 18px">Viva o ecossistema Scoliosis Day em vídeo.</h2><p class="lead rv" style="--d:.08s">Um convite em vídeo para conhecer o encontro, a plataforma e a comunidade que une ciência, prática clínica e formação sobre escoliose.</p><div class="acts rv" style="--d:.14s;display:flex;gap:14px;flex-wrap:wrap;margin-top:26px"><a class="btn or" href="#experience">Experience 2027 →</a><a class="btn tl" href="#academy">Conhecer o Academy →</a></div></div>
+  </div></section>
+
+  <section class="des"><div class="wrap">
+    <div class="tmh"><span class="kick rv">Nosso desafio</span><h2 class="display rv" style="margin:12px auto 0;max-width:15em">Educação científica que chega ao paciente.</h2></div>
+    <div class="dflow">
+      <div class="dn rv"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></i><b>Acesso à educação científica</b></div>
+      <span class="da" aria-hidden="true"></span>
+      <div class="dn rv" style="--d:.08s"><i class="fi or"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6.500 7-6.500s7 2.500 7 6.500"/></svg></i><b>Profissionais mais preparados</b></div>
+      <span class="da" aria-hidden="true"></span>
+      <div class="d3">
+        <div class="dn rv"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M3 20c0-3.500 2.500-6 6-6s6 2.500 6 6M16 14c3 0 5 2 5 5"/></svg></i><b>População melhor assistida</b></div>
+        <div class="dn rv" style="--d:.08s"><i class="fi or"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2.500"/><path d="M8 20h8M12 16v4M8 12l3-3 2 2 3-4"/></svg></i><b>Médicos com mais acesso a novas técnicas, tecnologias de ponta e parceiros,</b><small>fortalecendo sua atuação no tratamento cirúrgico e conservador.</small></div>
+        <div class="dn rv" style="--d:.16s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></i><b>Fisioterapeutas e equipes com melhor assistência pré e pós-cirúrgica,</b><small>responsável pelo retorno da funcionalidade com eficiência.</small></div>
+      </div>
+      <span class="da" aria-hidden="true"></span>
+      <div class="dres rv"><b>Melhores resultados</b><strong>no tratamento cirúrgico e conservador</strong><p>O tratamento cirúrgico é melhor quando toda a equipe multidisciplinar está afinada. Isso já é defendido pela ciência.</p></div>
+    </div>
+  </div></section>
+
+  <section class="aps pts pts2"><div class="wrap"><div class="tmh" style="margin-bottom:26px"><span class="kick rv">Patrocinadores</span></div></div>
+    <div class="mq" aria-label="Patrocinadores: Spinal Technology e BackScnr"><div class="mqt mqr"><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span></div></div></section>
+
+  <section class="p3"><div class="wrap">
+    <div class="two" style="align-items:end;margin-bottom:clamp(28px,4cqw,56px)">
+      <div><span class="kick rv">Experience 2027</span><h2 class="display rv" style="margin-top:12px">Três pilares científicos para a próxima edição.</h2></div>
+      <p class="lead rv" style="--d:.1s">Um cronograma pensado como jornada de aprendizagem, sem palestras isoladas: da origem da escoliose ao acompanhamento multidisciplinar ao longo da vida.</p>
+    </div>
+    <div class="pil">
+      <article class="pl rv"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/></svg></i><span class="en">Science</span><h3 class="display">Ciência</h3><p>Genética, epigenética, biomecânica, neurociência da dor, prognóstico e tratamentos baseados em evidências.</p></article>
+      <article class="pl rv" style="--d:.08s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></i><span class="en">Technology</span><h3 class="display">Tecnologia</h3><p>Inteligência artificial, avaliação tridimensional, inovação em coletes ortopédicos, planejamento terapêutico e avanços cirúrgicos.</p></article>
+      <article class="pl rv" style="--d:.16s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></i><span class="en">Multidisciplinary Care</span><h3 class="display">Cuidado multidisciplinar</h3><p>Integração entre medicina, fisioterapia, ortetização, psicologia, pesquisa científica, paciente e família.</p></article>
+    </div>
+  </div></section>
+
+  <section class="viewer"><div class="wrap vbox">
+    <div class="vtext">
+      <span class="kick rv">Entenda a curva</span>
+      <h2 class="display rv">Veja como a coluna muda com o ângulo.</h2>
+      <p class="lead rv" style="--d:.08s">Arraste o controle e acompanhe, em 3D, como a curvatura altera a posição das vértebras e a medida de Cobb, referência da prática clínica.</p>
+      <div class="range rv" style="--d:.14s"><label for="rng">Intensidade da curva <output id="out">0°</output></label><input id="rng" type="range" min="0" max="100" value="62" aria-label="Intensidade da curva"></div>
+      <p class="small rv">Modelo ilustrativo e simplificado. Não substitui a avaliação de um profissional de saúde.</p>
+    </div>
+    <div class="vpanel rv" style="--d:.1s" id="vpanel">
+      <div class="hud">ESCOLIOSE · VISÃO POSTERIOR</div>
+      <canvas id="cv2" aria-label="Visualizador 3D interativo da coluna"></canvas>
+      <div class="tag o" id="tC"><em>Cobb 0°</em></div>
+      <div class="hud2">Arraste a coluna para girar</div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="two" style="margin-bottom:clamp(30px,4cqw,56px)">
+      <h2 class="display rv">Trajetória: da iniciativa pioneira à potência internacional.</h2>
+      <p class="lead rv" style="--d:.1s">Em quatro edições, o Scoliosis Day consolidou-se como o maior evento científico multidisciplinar dedicado à escoliose e às deformidades da coluna vertebral no Brasil, conectando especialistas e referências mundiais ao conhecimento, à inovação e à prática clínica de excelência.</p>
+    </div>
+    <div class="gal">
+      <figure class="ph g1 rv"><img loading="lazy" src="img/e4-plenaria.jpg" alt="Plateia assistindo a uma palestra na 4ª edição" style="object-position:50% 40%"><figcaption>4ª edição</figcaption></figure>
+      <figure class="ph g2 rv" style="--d:.08s"><img loading="lazy" src="img/e3-plenaria.jpg" alt="Plateia lotada na 3ª edição" style="object-position:60% 40%"><figcaption>3ª edição</figcaption></figure>
+      <figure class="ph g3 rv" style="--d:.14s"><img loading="lazy" src="img/e2-spine.jpg" alt="Palestrante diante de slide com desenho da coluna" style="object-position:50% 30%"><figcaption>2ª edição</figcaption></figure>
+      <figure class="ph g4 rv" style="--d:.1s"><img loading="lazy" src="img/e1-grupo.jpg" alt="Equipe e convidados da 1ª edição" style="object-position:50% 40%"><figcaption>1ª edição</figcaption></figure>
+      <figure class="ph g5 rv" style="--d:.18s"><img loading="lazy" src="img/e4-palestrante.jpg" alt="Palestrante na 4ª edição" style="object-position:55% 30%"><figcaption>4ª edição</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="hh"><div class="wrap hhg">
+    <div class="hhl">
+      <span class="kick rv">Hall de Estrelas</span>
+      <h2 class="display rv" style="margin:12px 0 22px">Referências internacionais no mesmo palco.</h2>
+      <p class="lead rv" style="--d:.08s">Quem já passou pelo palco do Scoliosis Day e ajudou a elevar o nível científico do encontro.</p>
+      <div class="names rv" style="--d:.1s"><span>Dr. Manuel Rigo</span><span>Dra. Sanja Schreiber</span><span>Dra. Sabrina Donzelli</span><span>Dr. René Castelein</span></div>
+      <a class="btn tl rv" href="#hall" style="margin-top:30px;--d:.16s">Ver o Hall de Estrelas →</a>
+    </div>
+    <div class="vpanel globe rv" style="--d:.1s">
+      <div class="hud">ECOSSISTEMA INTERNACIONAL</div>
+      <canvas id="cv3" aria-label="Globo terrestre com conexões entre países e uma coluna vertebral ao centro"></canvas>
+      <div class="hud2">Conexões ilustrativas</div>
+    </div>
+  </div></section>
+
+  <section class="mk"><div class="wrap"><div class="tmh"><h2 class="display rv" style="margin:0 auto;max-width:14em">Marcas que fazem parte desta <em class="eco2">história</em></h2></div>
+    <div class="mkg">
+      <div class="mkc rv"><h3>1ª edição</h3><ul><li>Real Hospital Português</li><li>ABTE</li><li>Ortopedia Boa Viagem</li><li>Centro Ortopédico</li><li>Bright Medical</li></ul></div>
+      <div class="mkc rv" style="--d:.07s"><h3>2ª edição</h3><ul><li>ABTE</li><li>Brainlab</li><li>Centro Ortopédico</li><li>Grupo Vertical</li><li>Cineticsphysio</li></ul></div>
+      <div class="mkc rv" style="--d:.14s"><h3>3ª edição</h3><ul><li>SBC</li><li>Real Hospital Português</li><li>ABTE</li><li>IOT</li><li>TrueMed</li><li>Centro Ortopédico</li><li>Ortopedia Boa Viagem</li><li>Bunch Medical</li><li>Mediar</li><li>Grupo Bioimports</li><li>Luck Viagens</li></ul></div>
+      <div class="mkc rv" style="--d:.21s"><h3>4ª edição</h3><ul><li>SBC</li><li>CREFITO-1</li><li>Curvy Girls</li><li>AACD</li><li>Real Hospital Português</li><li>Back SCNR</li><li>Bunch Medical</li><li>Prothera</li><li>Centro Ortopédico</li><li>Spinal Technology</li></ul></div>
+    </div></div></section>
+
+  <section class="mk mkp"><div class="wrap"><div class="mkimgs"><img class="rv" src="img/marcas-e1.png" alt="Marcas da 1ª edição: Real Hospital Português, ABTE, Ortopedia Boa Viagem, Centro Ortopédico e Bright Medical"><img class="rv" style="--d:.07s" src="img/marcas-e2.png" alt="Marcas da 2ª edição: ABTE, Brainlab, Centro Ortopédico, Grupo Vertical e Cineticsphysio"><img class="rv" style="--d:.14s" src="img/marcas-e3.png" alt="Marcas da 3ª edição"><img class="rv" style="--d:.21s" src="img/marcas-e4.png" alt="Marcas da 4ª edição"></div></div></section>
+
+  <section class="aps"><div class="wrap"><div class="tmh" style="margin-bottom:26px"><span class="kick rv">Apoiadores</span></div></div>
+    <div class="mq" aria-label="Apoiadores: Curvy Grils e ABTE"><div class="mqt"><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span><span class="ap"><i></i>Curvy Grils</span><span class="ap"><i></i>ABTE</span></div></div></section>
+
+  <section class="aps pts pts1"><div class="wrap"><div class="tmh" style="margin-bottom:26px"><span class="kick rv">Patrocinadores</span></div></div>
+    <div class="mq" aria-label="Patrocinadores: Spinal Technology e BackScnr"><div class="mqt mqr"><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span><span class="ap"><i></i>Spinal Technology</span><span class="ap"><i></i>BackScnr</span></div></div></section>
+
+  <section class="tm"><div class="wrap">
+    <div class="tmh"><span class="kick rv">Depoimentos</span><h2 class="display rv" style="margin:12px auto 0;max-width:16em">Quem viveu o Scoliosis Day conta o impacto do encontro na sua prática.</h2></div>
+    <div class="car rv" id="car" aria-roledescription="carrossel" aria-label="Depoimentos">
+      <div class="cview"><div class="ctrack" id="ctrack"></div></div>
+      <div class="cnav"><button id="cprev" aria-label="Depoimento anterior">←</button><div class="dots" id="cdots"></div><button id="cnext" aria-label="Próximo depoimento">→</button></div>
+    </div>
+  </div></section>
+
+  <section style="padding-top:0"><div class="wrap">
+    <div class="band rv">
+      <div><h2 class="display">Black Friday do Scoliosis Day Academy</h2><p class="lead" style="margin-top:16px">Só até 30/11, às 23h59. Depois, o Academy volta ao valor cheio.</p></div>
+      <div class="side"><a class="btn wh" href="#academy">Quero ver as condições →</a></div>
+    </div>
+  </div></section>
+</section>
+
+<!-- SOBRE -->
+<section class="page" id="p-sobre" style="padding:0">
+  <div class="phero"><div class="wrap"><span class="kick" style="color:#0A3A44">Sobre nós</span><h1 class="display" style="margin-top:10px">Estamos fazendo história!</h1><p class="lead">Em quatro edições, o Scoliosis Day saiu de 63 para 272 participantes e já recebeu nomes como Manuel Rigo, Sanja Schreiber, Sabrina Donzelli e René Castelein. Uma trajetória construída, edição após edição, por quem decidiu levar o debate sobre escoliose a sério no Brasil.</p></div></div>
+  <section><div class="wrap">
+    <div class="tiles">
+      <div class="tile rv"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M8 20h8M12 16v4"/><path d="M10.5 8.5v3l3-1.5z" fill="currentColor"/></svg></i><h3>Formato híbrido e pré-congresso</h3><p class="small">O Scoliosis Day conta com tradução simultânea e modalidade online, ampliando o acesso a profissionais de fora do Brasil. O pré-congresso Conteúdo Premium disponibiliza aulas com especialistas antes mesmo do evento presencial.</p></div>
+      <div class="tile rv" style="--d:.06s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/></svg></i><h3>Networking qualificado</h3><p class="small">Os vínculos construídos durante o Scoliosis Day frequentemente resultam em parcerias clínicas e colaborações científicas que se estendem além da programação oficial.</p></div>
+      <div class="tile rv" style="--d:.12s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg></i><h3>Atuação integrada</h3><p class="small">Cirurgiões da coluna vertebral, fisioterapeutas, ortesistas e psicólogos participam da mesma programação, refletindo a abordagem integrada exigida pelo tratamento da escoliose.</p></div>
+      <div class="tile rv" style="--d:.18s"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></i><h3>Recife é onde nascemos</h3><p class="small">Recife, coração pulsante do Nordeste, é muito mais que um destino: é um polo de inovação, conhecimento e calor humano. Com profissionais de excelência e uma cultura de hospitalidade única, o estado oferece uma experiência completa.</p></div>
+    </div>
+  </div></section>
+  <section style="background:linear-gradient(180deg,#F2FBFC,#DDF6F9)"><div class="wrap">
+    <div class="tmh"><span class="kick rv">Quem organiza</span><h2 class="display rv" style="margin:12px auto 0">Comissão organizadora</h2></div>
+    <figure class="ph rv" style="aspect-ratio:21/9;margin-bottom:28px"><img loading="lazy" src="img/e1-comissao.jpg" alt="Comissão organizadora do Scoliosis Day" style="object-position:40% 30%"></figure>
+    <div class="hall hall3" id="comissao"></div>
+    <div class="tmh" style="margin-top:clamp(50px,7cqw,90px)"><span class="kick rv">Quem decide o conteúdo</span><h2 class="display rv" style="margin:12px auto 0">Curadoria científica</h2></div>
+    <div class="hall hall5" id="curadoria"></div>
+    <div style="text-align:center;margin-top:50px"><a class="btn or" href="#patrocinadores">Seja um Patrocinador →</a></div>
+  </div></section>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="page" id="p-experience" style="padding:0">
+  <div class="phero">
+    <div class="wrap"><h1 class="display">Scoliosis Day Experience</h1><p class="lead">O encontro internacional de ciência, tecnologia e cuidado multidisciplinar sobre escoliose. Cinco edições, uma só jornada de aprendizagem.</p></div></div>
+  <section><div class="wrap">
+    <div class="tabs" id="tabs" role="tablist"><button class="on" data-e="5">5ª edição · 2027</button><button data-e="4">4ª edição</button><button data-e="3">3ª edição</button><button data-e="2">2ª edição</button><button data-e="1">1ª edição</button></div>
+
+    <div class="ed on" id="e5">
+      <div class="next"><div class="dtl big"><span class="std">Save the date</span><b>28 e 29</b><span>de outubro de 2027</span></div><div><span class="kick">Recife, Pernambuco</span><h2 class="display" style="margin:10px 0 14px">A 5ª edição do Scoliosis Day Experience já tem data.</h2><span class="soon">Inscrições em breve</span><p class="lead" style="margin-top:14px">O programa foi desenhado como uma sequência lógica de aprendizagem, sem palestras isoladas. O participante acompanha a escoliose da origem à avaliação, ao prognóstico e à tomada de decisão, passa pelo tratamento conservador e cirúrgico e chega ao acompanhamento multidisciplinar ao longo da vida.</p></div></div>
+      <div class="pil" style="margin-top:clamp(28px,4cqw,56px)">
+        <article class="pl"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/></svg></i><span class="en">Science</span><h3 class="display">Ciência</h3><p>Genética, epigenética, biomecânica, neurociência da dor, prognóstico e tratamentos baseados em evidências.</p></article>
+        <article class="pl"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></i><span class="en">Technology</span><h3 class="display">Tecnologia</h3><p>Inteligência artificial, avaliação tridimensional, inovação em coletes ortopédicos, planejamento terapêutico e avanços cirúrgicos.</p></article>
+        <article class="pl"><i class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></i><span class="en">Multidisciplinary Care</span><h3 class="display">Cuidado multidisciplinar</h3><p>Integração entre medicina, fisioterapia, ortetização, psicologia, pesquisa científica, paciente e família.</p></article>
+      </div>
+      <div class="journey rv"><h3 class="display">A jornada de aprendizagem</h3><p class="jsub">Da origem da escoliose ao acompanhamento multidisciplinar ao longo da vida.</p><ol class="flow"><li style="--i:0"><span class="nd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4 2.500-6 7-6 0 4.500-2.500 6-7 6z"/><path d="M12 15c0-3-2-4.500-5.500-4.500C6.500 14 8.500 15 12 15z"/></svg><em>1</em></span><b>Origem</b></li><li style="--i:1"><span class="nd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.500"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></svg><em>2</em></span><b>Avaliação</b></li><li style="--i:2"><span class="nd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg><em>3</em></span><b>Prognóstico</b></li><li style="--i:3"><span class="nd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8M12 8l-6-4M12 8l6-4"/><path d="M6 4v5M18 4v5"/></svg><em>4</em></span><b>Tomada de decisão</b></li><li style="--i:4"><span class="nd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg><em>5</em></span><b>Tratamento conservador e cirúrgico</b></li><li style="--i:5"><span class="nd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8a4 4 0 1 0 0 8c4 0 6-8 10-8a4 4 0 1 1 0 8c-4 0-6-8-10-8z"/></svg><em>6</em></span><b>Acompanhamento ao longo da vida</b></li></ol></div>
+    </div>
+
+    <div class="ed" id="e4"><div class="trio"><img src="img/e4-plenaria.jpg" alt="" style="object-position:50% 40%"><img src="img/e4-grupo.jpg" alt="" style="object-position:50% 40%"></div>
+      <div class="two"><div><span class="kick">4ª edição · Recife · 2026 · O grande salto</span><h2 class="display" style="margin-top:12px">Consolidação entre os grandes eventos da área</h2><p class="lead" style="margin-top:14px">Um novo espaço, um público recorde e referências internacionais reunidas pela primeira vez</p></div>
+      <figure class="ph photo-tall" style="aspect-ratio:4/3"><img loading="lazy" src="img/e4-plenaria.jpg" alt="Plateia da 4ª edição" style="object-position:50% 40%"></figure></div>
+      
+      <div class="ebody"><p>A quarta edição marcou uma nova fase de expansão para o Scoliosis Day. Pela primeira vez em Recife, o evento foi realizado fora da estrutura do Real Hospital Português, ocupando um espaço de maior porte no Recife Expo Center. A mudança refletiu o crescimento do público, da programação científica e da estrutura necessária para a realização do encontro.</p><p>A edição reuniu 272 participantes, demonstrando a evolução do evento e sua capacidade de mobilizar uma comunidade cada vez maior de profissionais interessados na escoliose. Outro importante diferencial foi a presença de três convidados internacionais. Sanja Schreiber retornou a Recife, retomando sua conexão com o evento desde a primeira edição. Sabrina Donzelli, principal convidada da segunda edição, também participou novamente, acompanhada por Dr. René Castelein.</p><p>A presença de Dr. René Castelein fortaleceu ainda mais a perspectiva médica da programação. Com isso, o caráter multidisciplinar do Scoliosis Day tornou-se ainda mais evidente, promovendo a integração entre médicos, fisioterapeutas e profissionais de diferentes áreas envolvidas no cuidado de pessoas com escoliose. Ao todo, a quarta edição contou com 27 palestrantes nacionais e internacionais, compondo uma programação científica ampla, diversa e qualificada.</p><p>Com um público maior, um novo espaço, maior presença internacional e uma programação mais robusta, o Scoliosis Day passou a integrar definitivamente o calendário dos grandes eventos dedicados à escoliose e ao tratamento multidisciplinar.</p></div><div class="estats"><div><b>272</b><span>participantes</span></div><div><b>27</b><span>palestrantes</span></div><div><b>2 dias</b><span>de imersão</span></div></div>
+      <div class="gal" style="margin-top:20px;grid-auto-rows:clamp(110px,15cqw,220px)"><figure class="ph" style="grid-column:1/13;grid-row:1/3"><img loading="lazy" src="img/e4-palestrante.jpg" alt="Palestrante da 4ª edição" style="object-position:50% 25%"></figure></div>
+    </div>
+
+    <div class="ed" id="e3"><div class="trio"><img src="img/e3-plenaria.jpg" alt="" style="object-position:60% 45%"><img src="img/e3-rigo-sorriso.jpg" alt="" style="object-position:50% 30%"></div>
+      <div class="two"><div><span class="kick">3ª edição · Recife · 2025 · Uma ode ao Dr. Manuel Rigo</span><h2 class="display" style="margin-top:12px">O retorno a Recife e um novo patamar para o evento</h2></div>
+      <figure class="ph photo-tall" style="aspect-ratio:4/3"><img loading="lazy" src="img/e3-rigo.jpg" alt="Manuel Rigo durante workshop" style="object-position:50% 22%"></figure></div>
+      <div class="vwrap"><div class="vid v169 rv"><img loading="lazy" src="img/e3-plenaria.jpg" alt="" style="object-position:60% 45%"><span class="vshade"></span><button class="vplay" aria-label="Reproduzir vídeo"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button><span class="vtag"><b>Vídeo da 3ª edição</b><i>Vídeo do site atual entra aqui</i></span></div></div>
+      <div class="ebody"><p>Na terceira edição, o Scoliosis Day retornou a Recife, fortalecendo sua conexão com a cidade onde o projeto teve início. O principal convidado internacional foi Dr. Manuel Rigo, criador do Conceito Rigo e um dos responsáveis pelo desenvolvimento do colete Rigo Chêneau, recurso amplamente reconhecido no tratamento conservador da escoliose.</p><p>A participação de Dr. Manuel Rigo representou um divisor de águas na trajetória do evento. Sua presença elevou o nível científico da programação, ampliou a visibilidade do Scoliosis Day e atraiu ainda mais profissionais interessados no debate multidisciplinar sobre a escoliose.</p><p>A edição registrou um crescimento expressivo de público, reunindo 242 participantes, além de apresentar uma programação mais ampla e um número significativamente maior de palestrantes. O evento contou com o apoio do Real Hospital Português e de importantes marcas e instituições comprometidas com o desenvolvimento científico e com a abordagem integrada da escoliose.</p><p>A terceira edição consolidou o Scoliosis Day como um evento de relevância crescente, capaz de reunir profissionais, instituições e empresas em torno de um objetivo comum: aprimorar o conhecimento e promover uma assistência cada vez mais qualificada.</p></div><div class="estats"><div><b>242</b><span>participantes</span></div><div><b>33</b><span>palestrantes</span></div><div><b>3 dias</b><span>de imersão</span></div></div>
+      <div class="gal" style="margin-top:20px;grid-auto-rows:clamp(110px,15cqw,220px)"><figure class="ph" style="grid-column:1/13;grid-row:1/3"><img loading="lazy" src="img/e3-plenaria.jpg" alt="Plateia da 3ª edição" style="object-position:60% 45%"></figure></div>
+    </div>
+
+    <div class="ed" id="e2"><div class="trio"><img src="img/e2-grupo.jpg" alt="" style="object-position:50% 40%"><img src="img/e2-sala.jpg" alt="" style="object-position:50% 50%"></div>
+      <div class="two"><div><span class="kick">2ª edição · Campinas · 2024</span><h2 class="display" style="margin-top:12px">Expansão para Campinas e fortalecimento científico</h2></div>
+      <figure class="ph photo-tall" style="aspect-ratio:4/3"><img loading="lazy" src="img/e2-retrato.jpg" alt="Palestrante da 2ª edição" style="object-position:50% 25%"></figure></div>
+      <div class="vwrap"><div class="vid v169 rv"><img loading="lazy" src="img/e2-sorriso.jpg" alt="" style="object-position:50% 30%"><span class="vshade"></span><button class="vplay" aria-label="Reproduzir vídeo"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button><span class="vtag"><b>Vídeo da 2ª edição</b><i>Espaço para o vídeo</i></span></div></div>
+      <div class="ebody"><p>Após o sucesso da primeira edição, o Scoliosis Day começou a despertar o interesse de profissionais de outras regiões do país. Durante as conexões estabelecidas a partir da primeira edição, Aline Granato demonstrou interesse em levar o projeto para Campinas. A realização da segunda edição também contou com o apoio e a colaboração direta de Patrícia Baracat, Núbia Santiago e Maria Cláudia Monteiro, integrantes da diretoria da Associação Brasileira de Tratamento da Escoliose, ABTE. Assim, a segunda edição marcou a primeira realização do Scoliosis Day fora de Recife.</p><p>Sabrina Donzelli, então recém-eleita presidente da SOSORT, foi a principal convidada internacional da edição. Sua presença representou um importante avanço científico para o evento, fortalecendo sua credibilidade e ampliando o debate sobre o tratamento conservador e multidisciplinar da escoliose.</p><p>A segunda edição apresentou um crescimento significativo em relação à anterior. O evento praticamente triplicou de tamanho, tanto em número de participantes presenciais e online quanto na quantidade de palestrantes envolvidos. A participação médica também se tornou mais expressiva, contribuindo para a consolidação do caráter multidisciplinar do Scoliosis Day e para o aumento de sua relevância no cenário nacional.</p><p>Foi também durante a segunda edição que surgiu o conteúdo premium do evento, idealizado por Aline Granato. A iniciativa ampliou a experiência dos participantes e criou uma nova possibilidade de acesso a conteúdos especializados.</p></div><div class="estats"><div><b>135</b><span>participantes</span></div><div><b>26</b><span>palestrantes</span></div><div><b>+26h</b><span>de imersão</span></div></div>
+      <div class="gal" style="margin-top:20px;grid-auto-rows:clamp(110px,15cqw,220px)"><figure class="ph" style="grid-column:1/13;grid-row:1/3"><img loading="lazy" src="img/e2-sorriso.jpg" alt="Palestrante da 2ª edição" style="object-position:50% 30%"></figure></div>
+    </div>
+
+    <div class="ed" id="e1"><div class="trio"><img src="img/e1-comissao.jpg" alt="" style="object-position:40% 30%"><img src="img/e1-palestrantes.jpg" alt="" style="object-position:30% 30%"></div>
+      <div class="two"><div><span class="kick">1ª edição · Recife · 2023</span><h2 class="display" style="margin-top:12px">O início de um movimento multidisciplinar</h2><p class="lead" style="margin-top:14px">A origem de um movimento multidisciplinar que está fazendo história</p></div>
+      <figure class="ph photo-tall" style="aspect-ratio:4/3"><img loading="lazy" src="img/e1-grupo.jpg" alt="Equipe e convidados da 1ª edição" style="object-position:55% 40%"></figure></div>
+      <div class="vwrap"><div class="vid v169 rv"><img loading="lazy" src="img/e1-grupo.jpg" alt="" style="object-position:50% 40%"><span class="vshade"></span><button class="vplay" aria-label="Reproduzir vídeo"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button><span class="vtag"><b>Vídeo da 1ª edição</b><i>Vídeo do site atual entra aqui</i></span></div></div>
+      <div class="ebody"><p>O Scoliosis Day nasceu de uma conversa durante o último módulo de uma formação no Método Schroth, realizada no Rio de Janeiro. Na ocasião, surgiu uma reflexão sobre a dificuldade de acesso, especialmente no Nordeste, a conhecimentos especializados relacionados ao tratamento da escoliose. A partir dessa necessidade, nasceu o desejo de compartilhar o conhecimento adquirido e ampliar o debate na região.</p><p>Recife foi escolhida para receber a primeira edição do evento, marcando o início de um projeto dedicado à disseminação de informação científica e à integração entre diferentes áreas da saúde. A primeira edição foi realizada nas dependências do Real Hospital Português, em Recife, contando com o apoio da instituição para a realização do evento.</p><p>Sanja Schreiber foi a principal convidada internacional da edição. Aproveitando sua passagem pelo Brasil, a profissional seguiu para Recife para participar do encontro e compartilhar sua experiência.</p><p>Desde sua concepção, o Scoliosis Day foi pensado como um evento multidisciplinar. Para ampliar as perspectivas sobre a escoliose, também foram convidados profissionais de diferentes especialidades médicas, incluindo endocrinologia, cirurgia torácica e cirurgia de coluna.</p><p>A primeira edição superou as expectativas da organização, alcançando um público expressivo tanto no formato presencial quanto no online. O resultado confirmou a relevância da iniciativa e demonstrou a necessidade de espaços dedicados à discussão integrada sobre a escoliose.</p></div><div class="estats"><div><b>63</b><span>participantes</span></div><div><b>7</b><span>palestrantes</span></div><div><b>+12h</b><span>de imersão</span></div></div>
+      <div class="gal" style="margin-top:20px;grid-auto-rows:clamp(110px,15cqw,220px)"><figure class="ph" style="grid-column:1/6;grid-row:1/3"><img loading="lazy" src="img/e1-palestrantes.jpg" alt="" style="object-position:30% 30%"></figure><figure class="ph" style="grid-column:6/13;grid-row:1/3"><img loading="lazy" src="img/e1-comissao.jpg" alt="" style="object-position:40% 30%"></figure></div>
+    </div>
+
+    </div></section>
+</section>
+
+<!-- ACADEMY -->
+<section class="page" id="p-academy" style="padding:0">
+  <div class="phero">
+    <div class="wrap"><span class="kick" style="color:#0A3A44">Black Friday</span><h1 class="display" style="margin-top:10px">Scoliosis Day Academy</h1><p class="lead">Só até 30/11, às 23h59. Depois, o Academy volta a R$ 1.497,00.</p></div></div>
+  <section><div class="wrap two" style="align-items:start">
+    <div>
+      <h2 class="display rv">Uma oportunidade que não volta neste valor.</h2>
+      <p class="lead rv" style="margin:18px 0 28px;--d:.08s">A plataforma permanente do ecossistema Scoliosis Day: gravações das edições, pré-congressos e ciência aplicada à prática, para estudar no seu ritmo.</p>
+      <ul class="checks rv" style="--d:.14s"><li>24 meses de acesso e certificado</li><li>Pré-congresso 2, 3 e 4</li><li>Scoliosis Day Experience, com as gravações das edições</li><li>Ciência aplicada à prática</li></ul>
+    </div>
+    <div class="price rv" style="--d:.1s">
+      <span class="kick">Última chamada: valor de Black Friday</span>
+      <div class="count" id="cd"><div><b id="cdD">0</b><span>dias</span></div><div><b id="cdH">0</b><span>horas</span></div><div><b id="cdM">0</b><span>min</span></div><div><b id="cdS">0</b><span>seg</span></div></div>
+      <div><span class="old">R$ 1.497,00</span><div class="big">R$ 1.139,64</div><p class="small">à vista, ou 12x de R$ 117,87 no cartão (com juros)</p><p class="after">Depois da Black Friday, o Academy volta a <b>R$ 1.497,00</b>.</p></div>
+      <a class="btn or" href="#academy" style="justify-content:center">Quero entrar no Academy →</a>
+    </div>
+  </div></section>
+  <section style="padding-top:0"><div class="wrap"><figure class="ph rv" style="aspect-ratio:3/1"><img loading="lazy" src="img/academy-banner.jpg" alt="Banner do Scoliosis Day Academy" style="object-position:50% 50%"></figure></div></section>
+</section>
+
+<!-- HALL -->
+<section class="page" id="p-hall" style="padding:0">
+  <div class="phero">
+    <div class="wrap"><h1 class="display">Hall de Estrelas</h1><p class="lead">Grandes referências mundiais da escoliose reunidas no Scoliosis Day.</p></div></div>
+  <section><div class="wrap">
+    <label class="find"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" placeholder="Buscar por nome…" aria-label="Buscar por nome"></label>
+    <div class="hall" id="hall" style="margin-top:32px"></div>
+  </div></section>
+</section>
+
+<!-- PATROCINADORES -->
+<section class="page" id="p-patrocinadores" style="padding:0">
+  <div class="phero">
+    <div class="wrap"><h1 class="display">Grandes marcas que fazem parte da nossa história</h1></div></div>
+  <section><div class="wrap">
+    <div class="mkg" style="margin-bottom:36px">
+      <div class="mkc"><h3>1ª edição</h3><ul><li>Real Hospital Português</li><li>ABTE</li><li>Ortopedia Boa Viagem</li><li>Centro Ortopédico</li><li>Bright Medical</li></ul></div>
+      <div class="mkc"><h3>2ª edição</h3><ul><li>ABTE</li><li>Brainlab</li><li>Centro Ortopédico</li><li>Grupo Vertical</li><li>Cineticsphysio</li></ul></div>
+      <div class="mkc"><h3>3ª edição</h3><ul><li>SBC</li><li>Real Hospital Português</li><li>ABTE</li><li>IOT</li><li>TrueMed</li><li>Centro Ortopédico</li><li>Ortopedia Boa Viagem</li><li>Bunch Medical</li><li>Mediar</li><li>Grupo Bioimports</li><li>Luck Viagens</li></ul></div>
+      <div class="mkc"><h3>4ª edição</h3><ul><li>SBC</li><li>CREFITO-1</li><li>Curvy Girls</li><li>AACD</li><li>Real Hospital Português</li><li>Back SCNR</li><li>Bunch Medical</li><li>Prothera</li><li>Centro Ortopédico</li><li>Spinal Technology</li></ul></div>
+    </div>
+    <div class="mkimgs mkpat"><img src="img/marcas-e1.png" alt="Marcas da 1ª edição"><img src="img/marcas-e2.png" alt="Marcas da 2ª edição"><img src="img/marcas-e3.png" alt="Marcas da 3ª edição"><img src="img/marcas-e4.png" alt="Marcas da 4ª edição"></div>
+    <div class="logos"><div class="rv">Spinal Technology</div><div class="rv" style="--d:.08s">BackScnr</div></div>
+    <div class="band rv" style="margin-top:clamp(30px,5cqw,60px)"><div><h2 class="display">Faça parte do próximo capítulo.</h2></div><div class="side"><a class="btn wh" href="#patrocinadores">Seja um patrocinador →</a></div></div>
+  </div></section>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="row">
+    <div><img src="brasao-branco.png" alt="" style="height:96px;filter:none"><p class="lead" style="font-size:1.05rem">Ecossistema internacional de ciência, prática clínica e formação sobre escoliose.</p></div>
+    <div><h5>Navegar</h5><a href="#sobre">O Scoliosis Day</a><a href="#experience">Experience</a><a href="#academy">Academy</a><a href="#hall">Hall de Estrelas</a><a href="#patrocinadores">Patrocinadores</a></div>
+    <div><h5>Contato</h5><a class="soc" href="https://www.instagram.com/scoliosisday/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>Instagram</a><a class="soc" href="https://www.linkedin.com/company/scoliosis-day/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3A2 2 0 1 0 4.5 7 2 2 0 0 0 4.5 3zM3 9h3v12H3zM9 9h2.900v1.700c.5-1 1.800-2 3.700-2 3.400 0 4 2.200 4 5.200V21h-3v-6.200c0-1.500 0-3.300-2-3.300s-2.300 1.500-2.300 3.200V21H9z"/></svg>LinkedIn</a><a class="soc" href="https://www.tiktok.com/@scoliosis.day" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.500 3c.3 2.300 1.700 3.800 4 4v3.100c-1.500 0-2.900-.4-4-1.200v6.200c0 3.200-2.500 5.600-5.600 5.600S5.300 18.300 5.300 15.200s2.500-5.600 5.600-5.600c.3 0 .6 0 .9.100v3.200a2.500 2.500 0 1 0 1.600 2.300V3z"/></svg>TikTok</a><span class="loc">Recife, Pernambuco</span></div>
+  </div>
+  <div class="end"><span>© Scoliosis Day</span></div>
+</div></footer>
+</div><!-- /vp -->
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="top"><img src="logo-white.svg" alt="Scoliosis Day"><button class="mclose" id="mclose" aria-label="Fechar menu">×</button></div>
+  <nav><a href="#home">Início</a><a href="#sobre">O Scoliosis Day</a><a href="#experience">Experience</a><a href="#academy">Academy</a><a href="#hall">Hall de Estrelas</a><a href="#patrocinadores">Patrocinadores</a></nav>
+  <a class="btn or" href="#academy">Black Friday Academy</a>
+</div>
+<div class="drawer" id="drawer"><div class="sheet"><div class="shh"><div class="mono" id="dm"></div><div><span class="kick" id="drole"></span><h3 class="display" id="dn"></h3></div></div><div id="dbody"></div><button class="btn gh" id="dx" style="margin-top:22px">Fechar</button></div></div>
+</div></div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const vp=$('#vp'),dev=$('#dev'),nav=$('#nav'),menu=$('#menu');
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* tamanho */
+$$('.seg button').forEach(b=>b.onclick=()=>{$$('.seg button').forEach(x=>x.classList.toggle('on',x===b));document.body.classList.toggle('mob',b.dataset.d==='m');setTimeout(()=>{pill();window.dispatchEvent(new Event('resize'))},560)});
+
+/* arcos finos laranja (alusão ao brasão): linhas contínuas, elegantes */
+function arcs(svg,cx,cy,rx,ry,side,n,gap){
+  let h='';
+  for(let k=0;k<n;k++){const o=k*gap,w=2.6-k*.7;
+    const x0=cx+side*(rx+o),top=cy-ry-o*.9,bot=cy+ry+o*.9;
+    h+=`<path d="M ${cx+side*(rx*.18)} ${top+ry*.1} C ${x0+side*18} ${top+ry*.35}, ${x0+side*18} ${bot-ry*.35}, ${cx+side*(rx*.18)} ${bot-ry*.1}" fill="none" stroke="#F98B3B" stroke-width="${w}" stroke-linecap="round" opacity="${(0.95-k*.22).toFixed(2)}"/>`}
+  svg.insertAdjacentHTML('beforeend',h)}
+
+/* rotas */
+const pages=['home','sobre','experience','academy','hall','patrocinadores'];
+const links=$$('#links a'),pillEl=$('#links .pill');
+function pill(){const a=$('#links a.on');if(!a){pillEl.style.opacity=0;return}pillEl.style.opacity=1;pillEl.style.left=a.offsetLeft+'px';pillEl.style.width=a.offsetWidth+'px'}
+function go(){
+  let h=(location.hash||'#home').slice(1);if(!pages.includes(h))h='home';
+  $$('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+  vp.scrollTo({top:0,behavior:'instant'});menu.classList.remove('on');pill();reveal();
+  window.dispatchEvent(new Event('resize'));
+}
+addEventListener('hashchange',go);
+$('#burger').onclick=()=>menu.classList.add('on');$('#mclose').onclick=()=>menu.classList.remove('on');
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('on')));
+vp.addEventListener('scroll',()=>nav.classList.toggle('sc',vp.scrollTop>30),{passive:true});
+
+/* revelações */
+let io;
+function reveal(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.dataset&&e.target.querySelector&&e.target.querySelector('[data-n]'))count(e.target)}}),{root:vp,threshold:.12});
+  $$('.page.on .rv').forEach(el=>{el.classList.remove('in');io.observe(el)});
+  setTimeout(()=>$$('.page.on .hero .rv').forEach(el=>el.classList.add('in')),60);
+}
+function count(root){root.querySelectorAll('[data-n]').forEach(b=>{if(b.dataset.done)return;b.dataset.done=1;const n=+b.dataset.n;if(RM){b.textContent=n;return}let t0=null;const f=ts=>{t0??=ts;const p=Math.min((ts-t0)/1400,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}
+
+/* abas */
+$$('#tabs button').forEach(b=>b.onclick=()=>{$$('#tabs button').forEach(x=>x.classList.toggle('on',x===b));$$('.ed').forEach(e=>e.classList.toggle('on',e.id==='e'+b.dataset.e))});
+
+/* contagem regressiva: 30/11/2026 23:59 (Recife) */
+const end=new Date('2026-11-30T23:59:59-03:00').getTime();
+function tick(){let d=Math.max(0,end-Date.now());const s=Math.floor(d/1e3);$('#cdD').textContent=Math.floor(s/86400);$('#cdH').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');$('#cdM').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');$('#cdS').textContent=String(s%60).padStart(2,'0')}
+tick();setInterval(tick,1000);
+
+/* hall */
+const stars=['Dr. Manuel Rigo','Dra. Sabrina Donzelli','Dra. Sanja Schreiber','Dr. René Castelein'];const pais={'Dr. Manuel Rigo':'Espanha','Dra. Sabrina Donzelli':'Itália','Dra. Sanja Schreiber':'Canadá','Dr. René Castelein':'Países Baixos'};
+const FL={'Espanha':'<rect width="32" height="8" fill="#C60B1E"/><rect y="8" width="32" height="16" fill="#FFC400"/><rect y="24" width="32" height="8" fill="#C60B1E"/>','Itália':'<rect width="11" height="32" fill="#009246"/><rect x="11" width="10" height="32" fill="#fff"/><rect x="21" width="11" height="32" fill="#CE2B37"/>','Canadá':'<rect width="32" height="32" fill="#fff"/><rect width="8" height="32" fill="#D52B1E"/><rect x="24" width="8" height="32" fill="#D52B1E"/><path d="M16 7l1.6 3.2 2.2-.8-.9 5 2.6-1.8.5 1.8 2.3-.3-1.2 3.4 1.5 1-5.2 4.2.4 3H16.400V26h-.8v-3.3h-.2l.4-3-5.200-4.200 1.500-1L10.400 11.300l2.300.3.500-1.800 2.600 1.800-.9-5 2.200.8z" fill="#D52B1E"/>','Países Baixos':'<rect width="32" height="11" fill="#AE1C28"/><rect y="11" width="32" height="10" fill="#fff"/><rect y="21" width="32" height="11" fill="#21468B"/>'};
+const flag=c=>`<svg class="flag" viewBox="0 0 32 32" aria-hidden="true"><defs><clipPath id="cp${c.length}"><circle cx="16" cy="16" r="16"/></clipPath></defs><g clip-path="url(#cp${c.length})">${FL[c]}</g></svg>`;
+const PEOPLE={"Vitória Lima": ["Organizador", [["ul", ["Fisioterapeuta especializada no tratamento conservador da escoliose", "Formação no Método Schroth ISST, escola alemã de referência internacional na reabilitação tridimensional da escoliose", "Membro da ABTE, Associação Brasileira de Tratamento da Escoliose", "Fisioterapeuta do Hospital Getúlio Vargas", "Integrante da Pró-Reitoria Acadêmica, contribuindo com ações de formação, ensino e desenvolvimento profissional na área da saúde"]]]], "Priscilla Almeida": ["Organizador", [["ul", ["Fisioterapeuta com formação em métodos voltados à reabilitação postural e ao tratamento conservador da escoliose", "Formação nos métodos RPG, Sohier, Isostretching, SEAS e Schroth ISST", "Membro da SOSORT, Sociedade Internacional de Tratamento Ortopédico e de Reabilitação da Escoliose", "Ex-membro da Diretoria da ABTE, Associação Brasileira de Tratamento da Escoliose"]]]], "Fabiola Gomes": ["Organizador", [["ul", ["Fisioterapeuta e profissional de Educação Física", "Graduada em Educação Física pela UFPE", "Graduada em Fisioterapia pela FIR", "Especialista em Fisiologia do Exercício pela UNIFESP", "Especialista em Fisioterapia Esportiva pela SONAFE", "Formação no Método Schroth ISST", "Membro da ABTE, Associação Brasileira de Tratamento da Escoliose", "Membro da SOSORT, Sociedade Internacional de Tratamento Ortopédico e de Reabilitação da Escoliose"]]]], "Dra. Patrícia Baracat": ["Curador Científico", [["ul", ["Fisioterapeuta, Osteopata DO e Mestre em Ciências da Reabilitação", "Presidente da Associação Brasileira de Tratamento da Escoliose", "Chair Elect do Comitê de Educação da SOSORT, Sociedade Internacional de Tratamento Ortopédico e de Reabilitação da Escoliose", "Professora do curso de Fisioterapia do ISECENSA", "Terapeuta Schroth ISST, com formação e experiência profissional na Curvy Spine, no Canadá", "Formação internacional em Reeducação Postural Global aplicada à escoliose, pela Université Internationale Permanente de Thérapie Manuelle, na França", "Formação complementar em International Schroth Three Dimensional Scoliosis Therapy, pela International Schroth-3D Scoliosis Therapy, Alemanha", "Especialização em Osteopatia Músculo-Esquelética Global", "Especialização em Anatomia Humana", "Atuação clínica em fisioterapia e osteopatia voltada ao tratamento das alterações posturais, escoliose e disfunções da coluna vertebral"]]]], "Dr. Túlio Rangel": ["Curador Científico", [["ul", ["Médico especialista em cirurgia da coluna, com mais de 14 anos de experiência", "Chefe da Especialização em Cirurgia da Coluna do Hospital Getúlio Vargas, em Recife", "Diretor Técnico do Centro AO Spine do Hospital Getúlio Vargas", "Fellowship em Cirurgia da Coluna pela Santa Casa de São Paulo", "Fellowship em Cirurgia da Coluna pelo Centro AO Spine do Hospital Cajuru, em Curitiba", "Fellowship em Cirurgia da Coluna pelo Orton Hospital, em Helsinque", "Estágio em Cirurgia da Coluna pela AACD, em São Paulo", "Membro titular da Sociedade Brasileira de Ortopedia e Traumatologia", "Membro da Sociedade Brasileira de Coluna", "Membro do Comitê de Capacitação Profissional da Sociedade Brasileira de Coluna", "Membro da North American Spine Society", "Membro da Scoliosis Research Society"]]]], "Dra. Aline Granato": ["Curador Científico", [["ul", ["Fisioterapeuta formada pela PUC Campinas", "Pós-graduada em Fisioterapia Ortopédica", "Vice-presidente e cofundadora da Associação Brasileira de Tratamento da Escoliose", "Sócia e integrante da equipe de Fisioterapia Cinetics Physio, no Instituto Wilson Mello, em Campinas", "Membro da SOSORT, Sociedade Internacional de Reabilitação e Tratamento da Escoliose", "Certificação Níveis I e II e curso de atualização no Método Schroth ISST", "Formação no Módulo I do Método SEAS", "Formação no Módulo I do BSPTS, Conceito Rigo", "Experiência clínica e formação em Reabilitação de Lombalgias baseada no sistema de classificação em subgrupos de Pittsburgh", "Formação em abordagem multidimensional e biopsicossocial das dores lombares crônicas", "Diversos cursos nas áreas de ortopedia e manejo da dor"]]]], "Dr. Olavo Letaif": ["Curador Científico", [["ul", ["Médico formado pela Faculdade de Medicina da Universidade de São Paulo", "Residência Médica em Ortopedia e Traumatologia pelo Hospital das Clínicas da FMUSP", "Especialização em Cirurgia da Coluna pelo Hospital das Clínicas da FMUSP", "Mestre em Ciências da Saúde pela Faculdade de Medicina da USP", "Doutor em Ortopedia e Traumatologia pela Faculdade de Medicina da USP", "Médico do Grupo de Coluna do IOT-HC-FMUSP", "Médico assistente do Grupo de Escoliose da AACD", "Médico do Grupo Médico Diretor da DWO Médicos Associados", "Fellowship no Serviço de Ortopedia do Hospital Johns Hopkins, em Baltimore, Estados Unidos", "Título de especialista pela Sociedade Brasileira de Ortopedia e Traumatologia", "Título de especialista pela Sociedade Brasileira de Coluna", "Membro efetivo da Sociedade Brasileira de Ortopedia e Traumatologia", "Membro efetivo da Sociedade Brasileira de Coluna", "Membro da Scoliosis Research Society", "Presidente do Comitê Científico da SOSORT"]]]], "Dr. Alberto Gotfryd": ["Curador Científico", [["ul", ["Mestre, Doutor e Pós-Doutor pela Faculdade de Ciências Médicas da Santa Casa de São Paulo", "Professor Instrutor da Faculdade de Ciências Médicas da Santa Casa de São Paulo", "Professor Convidado da Faculdade Israelita de Ciências da Saúde Albert Einstein", "Médico Assistente do Grupo de Coluna do Departamento de Ortopedia da Santa Casa de São Paulo", "Coordenador do Grupo Médico Assistencial de Coluna do Hospital Israelita Albert Einstein", "Médico titular da equipe de retaguarda de cirurgia de coluna do Hospital Israelita Albert Einstein", "Co-coordenador da Pós-Graduação Lato Sensu em Cirurgia Endoscópica da Coluna do Hospital Israelita Albert Einstein", "Membro da Comissão de Capacitação Profissional da Sociedade Brasileira de Coluna", "Active Fellow da Scoliosis Research Society", "Presidente do Capítulo Brasileiro da AO Spine", "Coordenador do Grupo de Estudos em Cirurgia Minimamente Invasiva da AO Spine Latin America"]]]], "Dr. Manuel Rigo": ["Palestrante", [["p", "Dr. Manuel Rigo, MD PhD é uma referência internacional no tratamento conservador das deformidades da coluna vertebral, com especial atuação em escoliose, fisioterapia específica e tratamento com coletes."], ["h", "Formação e Carreira"], ["ul", ["Formado em Medicina e Cirurgia pela Universidade Autônoma de Barcelona (UAB), em 1981, e doutor em Medicina e Cirurgia pela Universidade de Córdoba, em 2001;", "Iniciou sua carreira na área de Alergia e Medicina Clínica, mas, em 1985, direcionou sua atuação para a Medicina Física e Reabilitação, com especial interesse em coletes e fisioterapia para escoliose e outras deformidades da coluna vertebral;", "Em 1988, iniciou colaboração com Dr. Jacques Chêneau, seu mentor, contribuindo para a evolução do colete Chêneau e para o desenvolvimento dos conceitos de correção tridimensional. Seu trabalho deu origem ao reconhecido “3D Bracing Concept by Rigo”, também conhecido como colete do tipo Rigo-Chêneau;", "Foi professor convidado da Bundesfachschule für Orthopädie-Technik Dortmund (BUFA), na Alemanha, em 2002, e lecionou sobre deformidades da coluna na Escola de Fisioterapia Gimbernat, da UAB, de 1991 a 2017;", "Ensinou o método Schroth internacionalmente entre 1989 e 2008 e, posteriormente, passou a ensinar sob o nome BSPTS-Concept by Rigo."]], ["h", "Pesquisa e Contribuições"], ["ul", ["Desenvolveu o BSPTS-Concept by Rigo, uma evolução do método Schroth, influenciada pelas escolas francesa e italiana, baseada em Exercícios Fisioterapêuticos Específicos para Escoliose (PSSE) e integrada a uma equipe multidisciplinar de tratamento, seguindo o modelo biopsicossocial e os princípios da medicina baseada em evidências;", "É um dos membros fundadores da SOSORT (Society of Scoliosis Orthopaedic Rehabilitation Treatment) e foi seu primeiro presidente, entre 2006 e 2008. Também presidiu o Comitê de Educação da sociedade entre 2009 e 2016;", "Atuou como editor associado do periódico Scoliosis, posteriormente denominado Scoliosis and Spinal Disorders, até 2018;", "Ao longo de sua carreira, acompanhou crianças, adolescentes, adultos e suas famílias de diversas partes do mundo em sua clínica em Barcelona, com foco no tratamento das deformidades da coluna vertebral;", "Presidiu importantes encontros internacionais na área, incluindo o SIRER Meeting, em 1996, a International Conference on Conservative Management of Spinal Deformities, em 2004, e o encontro da SOSORT, em 2011."]]]], "Dra. Sabrina Donzelli": ["Palestrante", [["p", "Dr. Sabrina Donzelli é uma médica fisiatra italiana especializada no tratamento conservador da escoliose e outras deformidades da coluna. É Diretora de Pesquisa do National Scoliosis Center em Fairfax, Virgínia (EUA), e candidata a PhD na Universidade de Utrecht, com foco em modelos preditivos para doenças da coluna."], ["p", "Em 2022, foi eleita presidente da SOSORT, tornando-se a primeira mulher a assumir o cargo desde a fundação da sociedade. Tomou posse em 2024."], ["p", "Dr. Donzelli é reconhecida internacionalmente pela contribuição à pesquisa e pela coautoria das diretrizes clínicas da SOSORT, referência mundial no tratamento conservador da escoliose. Também atua na área educacional, com experiência em cursos internacionais e colaboração em programas como o Principles and Practice of Clinical Research da Harvard University."], ["p", "Seu trabalho combina liderança, pesquisa e educação, impulsionando avanços importantes no cuidado global da escoliose."]]], "Dra. Sanja Schreiber": ["Palestrante", [["p", "Dra. Sanja Schreiber é uma pesquisadora e fisioterapeuta de destaque internacional, especialista no tratamento conservador da escoliose, especialmente pelo Método Schroth."], ["p", "Possui doutorado em Ciências da Reabilitação e pós-doutorado em pesquisa de resultados em saúde pela Universidade de Alberta, onde atualmente é professora adjunta de Fisioterapia e instrutora internacional certificada pelo ISST."], ["p", "Durante seu doutorado, conduziu o primeiro ensaio clínico randomizado na América do Norte sobre os exercícios Schroth em adolescentes com escoliose idiopática, demonstrando benefícios importantes como melhora da curvatura, redução da dor e aumento da resistência muscular — estudos que fortaleceram a adoção do método nas Américas."], ["p", "É fundadora e diretora da Curvy Spine – Scoliosis & Kyphosis Rehabilitation Centre, em Edmonton, clínica referência em reabilitação de deformidades da coluna. Já tratou mais de mil pacientes e formou mais de 300 fisioterapeutas em diversos países."], ["p", "A Dra. Schreiber também atua em funções de liderança na SOSORT, contribuindo para comitês de Educação e Ciência, e é amplamente reconhecida pela contribuição à pesquisa, formação profissional e promoção de práticas baseadas em evidências para o cuidado da escoliose."]]], "Dr. René Castelein": ["Palestrante", [["p", "Prof. Dr. René M. Castelein é uma autoridade internacional em cirurgia ortopédica, com foco especial em deformidades da coluna vertebral, particularmente a escoliose idiopática. Atualmente, ele é professor emérito no Centro Médico Universitário de Utrecht (UMCU), na Holanda, onde liderou o Departamento de Ortopedia por mais de 20 anos."], ["h", "Formação e Carreira"], ["ul", ["Formado como cirurgião ortopédico na Holanda, realizou fellowship no Alfred I. duPont Hospital for Children, em Wilmington, Delaware, sob a orientação de Dr. G. Dean MacEwen, um dos fundadores da Scoliosis Research Society (SRS);", "Publicou mais de 250 artigos científicos revisados por pares, sendo cerca de 150 focados em escoliose, e supervisionou mais de 30 teses de doutorado;", "Autor de diversos capítulos em livros médicos, incluindo contribuições para o “Idiopathic Scoliosis: The Harms Study Group Treatment Guide”;"]], ["h", "Pesquisa e Contribuições"], ["ul", ["Suas pesquisas destacam os efeitos biomecânicos da postura ereta humana na instabilidade rotacional da coluna, sugerindo que a escoliose idiopática pode resultar de uma descompensação rotatória da coluna vertebral.", "Coeditor: Avanços na Etiologia da Escoliose Idiopática; uma Monografia que Abrange John F. Sarwark e René M. Castelein"]]]]};
+const ini=n=>n.replace(/^(Dra?\.\s)/,'').trim()[0];
+function openP(n){const p=PEOPLE[n];if(!p)return;$('#dn').textContent=n;
+ $('#dm').innerHTML=n.includes('Rigo')?'<img src="img/e3-rigo.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 22%;border-radius:50%">':ini(n);
+ $('#drole').textContent=p[0];
+ $('#dbody').innerHTML='<h4 class="cv">Currículo</h4>'+p[1].map(b=>b[0]==='ul'?'<ul>'+b[1].map(x=>'<li>'+x+'</li>').join('')+'</ul>':b[0]==='h'?'<h5>'+b[1]+'</h5>':'<p>'+b[1]+'</p>').join('');
+ $('#drawer').classList.add('on');$('#drawer .sheet').scrollTop=0}
+const mini=n=>{const b=PEOPLE[n][1][0];return b[0]==='ul'?b[1][0]:b[1]};
+const avatar=n=>n.includes('Rigo')?'<span class="mono ph"><img src="img/e3-rigo.jpg" alt="" style="object-position:50% 22%"></span>':`<span class="mono">${ini(n)}</span>`;
+const card=(n,tag)=>`<button class="star" data-n="${n}">${avatar(n)}<h3>${n}</h3><small class="cty">${tag}</small><p class="mini">${mini(n)}</p><span class="btn gh">Ver detalhes</span></button>`;
+$('#comissao').innerHTML=['Vitória Lima','Priscilla Almeida','Fabiola Gomes'].map(n=>card(n,'Organizador')).join('');
+$('#curadoria').innerHTML=['Dra. Patrícia Baracat','Dr. Túlio Rangel','Dra. Aline Granato','Dr. Olavo Letaif','Dr. Alberto Gotfryd'].map(n=>card(n,'Curador Científico')).join('');
+document.querySelectorAll('#comissao .star,#curadoria .star').forEach(c=>c.onclick=()=>openP(c.dataset.n));
+const hall=$('#hall');
+hall.innerHTML=stars.map(n=>`<button class="star" data-n="${n}">${n.includes('Rigo')?'<span class="mono ph"><img src="img/e3-rigo.jpg" alt="" style="object-position:50% 22%"></span>':`<span class="mono">${n.split(' ').pop()[0]}</span>`}<h3>${n}</h3><small class="cty">${flag(pais[n])}${pais[n]}</small><p class="mini">${mini(n)}</p><span class="btn gh">Ver detalhes</span></button>`).join('');
+$('#q').oninput=e=>{const v=e.target.value.toLowerCase();hall.querySelectorAll('.star').forEach(s=>s.style.display=s.dataset.n.toLowerCase().includes(v)?'':'none')};
+hall.querySelectorAll('.star').forEach(s=>{
+  s.onclick=()=>openP(s.dataset.n);
+  if(!RM){s.addEventListener('pointermove',e=>{const r=s.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;s.style.transform=`perspective(800px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-4px)`});s.addEventListener('pointerleave',()=>s.style.transform='')}
+});
+$('#dx').onclick=()=>$('#drawer').classList.remove('on');
+$('#drawer').onclick=e=>{if(e.target.id==='drawer')e.target.classList.remove('on')};
+
+/* ====== COLUNA 3D ====== */
+const N=17,SP=1.12;
+const g=(t,m,s)=>Math.exp(-Math.pow((t-m)/s,2));
+async function boot(){
+  let THREE,RoomEnvironment;
+  try{THREE=await import('three');({RoomEnvironment}=await import('three/addons/environments/RoomEnvironment.js'))}catch(e){document.body.classList.add('nogl');fallback();return}
+  const mk=(cv,opt)=>{
+    let renderer;try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'})}catch(e){document.body.classList.add('nogl');fallback();return null}
+    renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;renderer.outputColorSpace=THREE.SRGBColorSpace;
+    const scene=new THREE.Scene();
+    const pm=new THREE.PMREMGenerator(renderer);scene.environment=pm.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.6;
+    const cam=new THREE.PerspectiveCamera(26,1,.1,300);
+    const key=new THREE.DirectionalLight(0xffffff,2.4);key.position.set(10,14,22);scene.add(key);
+    const rim=new THREE.DirectionalLight(0x8ff6ff,3);rim.position.set(-18,6,-22);scene.add(rim);
+    const warm=new THREE.DirectionalLight(0xffa766,1.4);warm.position.set(16,-12,10);scene.add(warm);
+
+    const bone=new THREE.MeshPhysicalMaterial({color:0xf2e9d8,roughness:.46,clearcoat:.5,clearcoatRoughness:.3,sheen:.5,sheenColor:new THREE.Color(0xfff2e2),sheenRoughness:.5});
+    const disc=new THREE.MeshPhysicalMaterial({color:0xf98b3b,roughness:.32,clearcoat:.9,clearcoatRoughness:.2});
+    // corpo vertebral: lathe com cantos arredondados e cintura
+    const P=[],R=1,H=.34,r=.17;P.push(new THREE.Vector2(0,-H));P.push(new THREE.Vector2(R-r,-H));
+    for(let i=1;i<=8;i++){const a=-Math.PI/2+i/8*Math.PI/2;P.push(new THREE.Vector2(R-r+Math.cos(a)*r,-H+r+Math.sin(a)*r))}
+    for(let i=1;i<6;i++){const y=-H+r+(2*H-2*r)*i/6;const k=Math.abs(y)/H;P.push(new THREE.Vector2(R*(.93+.07*k*k),y))}
+    for(let i=0;i<=8;i++){const a=i/8*Math.PI/2;P.push(new THREE.Vector2(R-r+Math.cos(a)*r,H-r+Math.sin(a)*r))}
+    P.push(new THREE.Vector2(0,H));
+    const gBody=new THREE.LatheGeometry(P,48);
+    const gPed=new THREE.CapsuleGeometry(.17,.42,6,12),gLam=new THREE.TorusGeometry(.78,.15,12,40,Math.PI),
+          gSpin=new THREE.ConeGeometry(.15,.7,18),gTr=new THREE.CapsuleGeometry(.1,.32,6,12),gFac=new THREE.SphereGeometry(.19,16,12);
+    const group=new THREE.Group();scene.add(group);
+    const verts=[];
+    for(let i=0;i<N;i++){
+      const v=new THREE.Group(),t=i/(N-1);
+      const body=new THREE.Mesh(gBody,bone);body.scale.set(1.18,1,.9);v.add(body);
+      [-1,1].forEach(s=>{
+        const p=new THREE.Mesh(gPed,bone);p.rotation.x=Math.PI/2;p.position.set(s*.72,.05,-.78);v.add(p);
+        const tr=new THREE.Mesh(gTr,bone);tr.rotation.set(0,s*.5,Math.PI/2);tr.position.set(s*1.1,.1,-.7);tr.scale.set(1,.8+.35*(1-t),1);v.add(tr);
+        const f=new THREE.Mesh(gFac,bone);f.position.set(s*.68,.4,-1.05);f.scale.set(1,.6,1);v.add(f);
+        const f2=f.clone();f2.position.y=-.4;v.add(f2)});
+      const lam=new THREE.Mesh(gLam,bone);lam.rotation.x=-Math.PI/2;lam.position.set(0,.06,-.62);v.add(lam);
+      const sp=new THREE.Mesh(gSpin,bone);sp.rotation.x=-(Math.PI/2+.3);sp.scale.set(.85,1,.8);sp.position.set(0,-.1,-1.5);v.add(sp);
+      const s=.78+.5*Math.pow(t,1.1),sy=.92+.2*t;v.scale.set(s,sy,s);v.userData={s,sy};
+      group.add(v);verts.push(v)}
+    const discs=[];for(let i=0;i<N-1;i++){const d=new THREE.Mesh(new THREE.CylinderGeometry(.9,.9,1,40),disc);d.scale.set(1.1,.4,.82);group.add(d);discs.push(d)}
+    // sacro
+    const sac=new THREE.Mesh(new THREE.ConeGeometry(1.3,2.3,5,1),bone);sac.rotation.set(Math.PI,.4,0);group.add(sac);
+    // linhas de medida
+    const lmat=new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.9});
+    const mkLine=()=>{const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-4.6,0,0),new THREE.Vector3(4.6,0,0)]),lmat);return l};
+    const L1=mkLine(),L2=mkLine();group.add(L1,L2);
+    const pl=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,-N*SP*.5-1.5,0),new THREE.Vector3(0,N*SP*.5+1.5,0)]),new THREE.LineDashedMaterial({color:0xf98b3b,dashSize:.5,gapSize:.35,linewidth:2}));pl.computeLineDistances();group.add(pl);
+    const HH=N*SP;
+    let cobb=0,iu=0,il=0,apex=6;
+    function set(a){
+      const th=[],pos=[];
+      for(let i=0;i<N;i++){const t=(i+.5)/N;const f=tt=>a*(1.75*g(tt,.36,.2)-1.25*g(tt,.8,.15));
+        const x=f(t),e=.003,dx=(f(t+e)-f(t-e))/(2*e*HH);
+        const zf=tt=>-.9*Math.sin(Math.PI*tt)+ (tt>.62?1.7*Math.sin((tt-.62)/.38*Math.PI*.9):0);
+        const z=zf(t),dz=(zf(t+e)-zf(t-e))/(2*e*HH);
+        th.push(Math.atan(dx));pos.push([x,-(t*HH),z]);
+        const v=verts[i];v.position.set(x,-(t*HH),z);v.rotation.order='ZXY';v.rotation.set(Math.atan(dz)*.35,a*.1*g(t,.36,.2),-Math.atan(dx)*.5)}
+      for(let i=0;i<N-1;i++){const d=discs[i],A=verts[i],B=verts[i+1];d.position.copy(A.position).lerp(B.position,.5);d.quaternion.copy(A.quaternion).slerp(B.quaternion,.5)}
+      const last=verts[N-1];sac.position.set(last.position.x,last.position.y-2.1,last.position.z+.3);sac.rotation.z=-th[N-1];
+      let mx=-9,mn=9;iu=0;il=N-1;apex=0;let am=0;
+      for(let i=0;i<N;i++){if(th[i]>mx&&i<=9){mx=th[i];iu=i}if(Math.abs(pos[i][0])>am&&i<12){am=Math.abs(pos[i][0]);apex=i}}
+      for(let i=apex;i<N;i++){if(th[i]<mn){mn=th[i];il=i}}
+      cobb=a<.04?0:Math.round((mx-mn)*180/Math.PI);
+      L1.position.copy(verts[iu].position);L1.quaternion.copy(verts[iu].quaternion);L1.translateY(.36*verts[iu].userData.sy);
+      L2.position.copy(verts[il].position);L2.quaternion.copy(verts[il].quaternion);L2.translateY(-.36*verts[il].userData.sy);
+      L1.visible=L2.visible=a>.04;
+      pl.position.set(0,0,0);
+    }
+    group.position.y=HH/2+.9;
+    const o={renderer,scene,cam,group,verts,set,get cobb(){return cobb},get apex(){return apex},get lo(){return il},HH};
+    return o};
+
+  function resize(o,cv){const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;o.renderer.setSize(w,h,false);o.cam.aspect=w/h;
+    const d=(o.R?o.R*2.3:o.HH*1.12)/(2*Math.tan(26*Math.PI/360));const fit=Math.max(d,((o.R||o.HH)*.62)/(2*Math.tan(26*Math.PI/360))/Math.min(1,w/h*1.6)*1);o.cam.position.set(0,0,o.R?Math.max(d,fit)*(w/h<.9?1.05:.78):Math.max(d,fit)*(w/h<.9?1.3:1.14));o.cam.lookAt(0,0,0);o.cam.updateProjectionMatrix()}
+
+  function project(o,cv,obj,off){const v=obj.getWorldPosition(new THREE.Vector3()).project(o.cam);return[(v.x*.5+.5)*cv.clientWidth,(-v.y*.5+.5)*cv.clientHeight]}
+
+  function wire(cv,o,{tags,getA,auto}){
+    let yaw=Math.PI-.55,ty=yaw,drag=false,lx=0,vis=true,t0=performance.now(),px=0;
+    cv.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;cv.setPointerCapture(e.pointerId)});
+    cv.addEventListener('pointermove',e=>{if(drag){ty+=(e.clientX-lx)*.012;lx=e.clientX}else{px=(e.clientX/innerWidth-.5)}});
+    ['pointerup','pointercancel'].forEach(n=>cv.addEventListener(n,()=>drag=false));
+    new IntersectionObserver(es=>vis=es[0].isIntersecting,{root:vp}).observe(cv);
+    new ResizeObserver(()=>resize(o,cv)).observe(cv);resize(o,cv);
+    function frame(now){requestAnimationFrame(frame);if(!vis||document.hidden)return;
+      const tt=(now-t0)/1000;
+      if(!drag&&auto&&!RM)ty=Math.PI-.55+Math.sin(tt*.45)*.55+px*.25;
+      yaw+=(ty-yaw)*.08;o.group.rotation.y=yaw;if(o.tick)o.tick(tt,yaw);
+      o.renderer.render(o.scene,o.cam);
+      tags.forEach(([el,fn])=>{const [x,y]=fn();el.style.transform=`translate(${x+10}px,${y-14}px)`});
+    }
+    if(RM){o.group.rotation.y=yaw;if(o.tick)o.tick(0,yaw);o.renderer.render(o.scene,o.cam);new ResizeObserver(()=>o.renderer.render(o.scene,o.cam)).observe(cv)}else requestAnimationFrame(frame);
+  }
+
+
+  // globo científico com conexões e coluna ao centro
+  const c3=$('#cv3');
+  if(c3){const o3=mk(c3,{});
+    if(o3){
+      const R=12.5;o3.R=R;o3.set(.9);o3.cam.fov=26;
+      const P=(lon,lat,r=R)=>{const l=lon*Math.PI/180,f=lat*Math.PI/180;return new THREE.Vector3(r*Math.cos(f)*Math.sin(l),r*Math.sin(f),r*Math.cos(f)*Math.cos(l))};
+      const G=new THREE.Group();o3.scene.add(G);o3.globe=G;
+      // esfera translúcida + graticule
+      G.add(new THREE.Mesh(new THREE.SphereGeometry(R*.995,64,48),new THREE.MeshBasicMaterial({color:0x00a3b4,transparent:true,opacity:.22})));
+      const gl=[];for(let lat=-60;lat<=60;lat+=30){let prev=null;for(let lon=0;lon<=360;lon+=6){const p=P(lon,lat);if(prev)gl.push(prev,p);prev=p}}
+      for(let lon=0;lon<360;lon+=30){let prev=null;for(let lat=-90;lat<=90;lat+=6){const p=P(lon,lat);if(prev)gl.push(prev,p);prev=p}}
+      G.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(gl),new THREE.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.22})));
+      // contorno
+      G.add(new THREE.Mesh(new THREE.SphereGeometry(R*1.012,64,48),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.07,side:THREE.BackSide})));
+      // continentes em pontos
+      fetch('vendor/land.json').then(r=>r.json()).then(L=>{
+        const pos=new Float32Array(L.length*3);L.forEach((c,i)=>{const v=P(c[0],c[1]);pos.set([v.x,v.y,v.z],i*3)});
+        const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+        G.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:.3,transparent:true,opacity:1,sizeAttenuation:true})));
+        if(RM)c3.dispatchEvent(new Event('rr'))}).catch(()=>{});
+      // cidades e arcos (ilustrativos)
+      const C={rec:[-34.9,-8.05],sp:[-46.6,-23.5],ny:[-74,40.7],edm:[-113.5,53.5],mad:[-3.7,40.4],mil:[9.2,45.5],utr:[5.1,52.1],jnb:[28,-26.2],dxb:[55.3,25.2],tok:[139.7,35.7],ber:[13.4,52.5],syd:[151.2,-33.9],del:[77.2,28.6]};
+      const pairs=[['rec','mad'],['rec','edm'],['rec','mil'],['rec','utr'],['rec','ny'],['rec','jnb'],['rec','tok'],['rec','sp'],['mad','dxb'],['rec','ber'],['utr','del'],['ny','tok'],['mil','syd'],['edm','utr'],['jnb','syd']];
+      const runners=[];
+      pairs.forEach(([a,b],i)=>{const A=P(...C[a]),B=P(...C[b]);const mid=A.clone().add(B).multiplyScalar(.5);const k=1+Math.min(.62,A.distanceTo(B)/R*.42);mid.normalize().multiplyScalar(R*k);
+        const cv=new THREE.QuadraticBezierCurve3(A,mid,B);
+        G.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(cv.getPoints(56)),new THREE.LineBasicMaterial({color:a==='rec'?0xf98b3b:0xffd2a8,transparent:true,opacity:a==='rec'?.95:.7})));
+        const dot=new THREE.Mesh(new THREE.SphereGeometry(.2,12,10),new THREE.MeshBasicMaterial({color:0xffffff}));G.add(dot);runners.push([cv,dot,i*.13])});
+      Object.entries(C).forEach(([k,v])=>{const m=new THREE.Mesh(new THREE.SphereGeometry(k==='rec'?.5:.3,16,12),new THREE.MeshBasicMaterial({color:k==='rec'?0xf98b3b:0xffffff}));m.position.copy(P(...v,R*1.005));G.add(m);
+        if(k==='rec'){const r=new THREE.Mesh(new THREE.RingGeometry(.8,.95,40),new THREE.MeshBasicMaterial({color:0xf98b3b,side:THREE.DoubleSide,transparent:true,opacity:.8}));r.position.copy(P(...v,R*1.01));r.lookAt(0,0,0);G.add(r)}});
+      o3.tick=(t,yaw)=>{G.rotation.y=.61+Math.sin(t*.22)*.55+(yaw-(Math.PI-.55))*.6;runners.forEach(([cv,d,off])=>d.position.copy(cv.getPoint(((t*.18+off)%1))))};
+      wire(c3,o3,{auto:true,tags:[]});
+    }}
+
+  // visualizador
+  const c2=$('#cv2'),o2=mk(c2,{});
+  if(o2){const rng=$('#rng'),out=$('#out'),tC=$('#tC');const up=()=>{o2.set(rng.value/100*1.05);out.textContent=o2.cobb+'°';tC.querySelector('em').textContent='Cobb '+o2.cobb+'°'};rng.addEventListener('input',up);up();
+    wire(c2,o2,{auto:true,tags:[[tC,()=>project(o2,c2,o2.verts[o2.apex])]]})}
+}
+function fallback(){const g=$('#fbs');if(!g||g.childElementCount)return;let h='';for(let i=0;i<17;i++){const t=i/16,x=100+30*Math.exp(-Math.pow((t-.36)/.2,2))-22*Math.exp(-Math.pow((t-.8)/.15,2)),y=20+i*22,w=34+22*t;h+=`<rect x="${x-w/2}" y="${y}" width="${w}" height="14" rx="7"/>`}g.innerHTML=h}
+
+
+/* carrossel de depoimentos */
+(function(){
+const T=[["Dra. Sanja Schreiber", "Cientista clínica e professora adjunta na University of Alberta e fundadora do Curvy Spine, no Canadá.", "Minha carreira é dedicada ao avanço da reabilitação específica para escoliose por meio da pesquisa e prática clínica. Um dos marcos da minha trajetória foi liderar o primeiro ensaio clínico randomizado a demonstrar fortes evidências para exercícios de Schroth em adolescentes com escoliose idiopática, ajudando a transformar o tratamento. Mas as verdadeiras estrelas são minhas alunas Fabiola, Priscila e Vitoria! Após os cursos de Schroth, elas criaram a ideia de uma plataforma para conectar profissionais, pesquisadores e pacientes. Assim nasceu o Scoliosis Day! Tive a honra de ser a primeira convidada, em 2023, e estou muito feliz em ter retornado na 4ª edição, em Recife, com o apoio do Real Hospital Português. Mal posso esperar para reencontrar vocês e compartilhar conhecimento. Nos vemos em Recife!"], ["Dr. René Castelein", "Autoridade internacional em Cirurgia Ortopédica", "Foi uma honra e um grande prazer participar do Scoliosis Day 2026, em Recife. Participar do Scoliosis Day, o Evento Científico Multidisciplinar Internacional, vai muito além da atualização científica. Foi uma oportunidade de compartilhar conhecimentos e fortalecer a colaboração entre profissionais envolvidos no cuidado de pessoas com escoliose. A grande força do evento está em sua abordagem multidisciplinar, reunindo médicos, fisioterapeutas, ortesistas, psicólogos e famílias em um esforço colaborativo por um cuidado mais abrangente, individualizado e humanizado. Fazer parte do corpo docente internacional, compartilhar experiências e participar de discussões de casos proporciona visão ampla da escoliose e de seus impactos. Mais do que um encontro científico, o Scoliosis Day é uma oportunidade de conexão, aprendizado e colaboração, valorizando uma abordagem integrada e o papel essencial da família. Acima de tudo, contribui para melhorar a qualidade de vida das pessoas com escoliose."], ["Patricia Baracat", "Fisioterapeuta", "O Scoliosis Day: quatro edições, uma jornada que colocou o Brasil no mapa mundial! Da primeira, em 2023, à mais recente, em 2026, testemunhamos algo extraordinário: o nosso país se consolidando como parte do cenário mundial do tratamento conservador e cirúrgico da escoliose. Pela força e pela ousadia de Fabíola, Priscila e Vitória, construímos um espaço de discussão multidisciplinar riquíssima em torno de um tema que afeta crianças, jovens e adultos. Recebemos experts de todo o mundo, como o Dr. René Castelein, o Dr. Manuel Rigo, a Dra. Sabrina Donzelli e a Dra. Sanja Schreiber, além de grandes referências brasileiras, não menos importantes. Mais do que um evento, o Scoliosis Day uniu profissionais brasileiros com um único objetivo: discutir as melhores estratégias para alcançar o melhor resultado para nossos pacientes e suas famílias. Porque, no fim, é isso que move tudo: o cuidado. E o Brasil está cada vez mais preparado para oferecê-lo."], ["Bruna Pacheco", "Fisioterapeuta", "O Scoliosis Day é muito mais do que um evento sobre escoliose: é uma experiência transformadora! Só quem participa entende a grandiosidade desse encontro. Quem trata pacientes com escoliose e quer aprender, compartilhar e transformar a jornada deles em uma história de sucesso precisa participar."], ["Dr. Manuel Rigo", "Palestrante homenageado da 3ª Edição", "É fundamental que a informação científica, devidamente filtrada de desinformação, notícias falsas e promessas de técnicas milagrosas, chegue à sociedade em geral e, especialmente, às famílias afetadas. Para isso, é essencial o papel de organizações que aproximem não apenas os profissionais, mas também as famílias, por meio de eventos científicos e sociais. No Brasil, merece destaque o trabalho da associação Scoliosis Day, que organiza anualmente um evento com esse propósito, reunindo reconhecidos especialistas nacionais e internacionais. A partir da minha longa experiência neste campo, hoje em uma fase de aposentadoria reflexiva, incentivo todos os profissionais interessados e as famílias afetadas a participarem ativamente deste fantástico evento."], ["Aline Granato", "Fisioterapeuta", "O Scoliosis Day nasceu com o propósito de transformar o cenário do manejo das escolioses no Brasil. E, a cada ano, vemos esse propósito crescer, ganhar força e alcançar ainda mais pessoas. Quem participa do evento tem a oportunidade de aprender com experts do Brasil e do mundo, discutir casos, trocar experiências com colegas de diferentes regiões do país e, claro, ampliar sua rede de contatos e conexões. Mas o Scoliosis Day é muito mais do que conhecimento e networking. É uma experiência construída com muito amor, dedicação e coragem. E isso se sente em cada detalhe, do primeiro ao último minuto. Talvez seja justamente isso que torne o encontro tão especial e diferente de qualquer outro: ele não é apenas um evento que reúne profissionais. É um movimento que nos une em torno de um propósito maior. E é impossível viver essa experiência sem sentir orgulho de fazer parte dessa história."]];
+const track=$('#ctrack'),dots=$('#cdots');if(!track)return;
+const ini=n=>n.replace(/^(Dra?\.\s)/,'').split(' ').filter(Boolean).slice(0,2).map(x=>x[0]).join('');
+track.innerHTML=T.map((t,i)=>`<article class="slide" aria-label="${i+1} de ${T.length}"><div class="bub"><p>${t[2]}</p></div><div class="who2"><span class="av ${i%2?'or':''}">${t[0].includes('Rigo')?'<img src="img/e3-rigo.jpg" alt="">':ini(t[0])}</span><span><b>${t[0]}</b><small>${t[1]}</small></span></div></article>`).join('');
+dots.innerHTML=T.map((_,i)=>`<i data-i="${i}"></i>`).join('');
+let cur=0,timer;
+function go(i){cur=(i+T.length)%T.length;track.style.transform=`translateX(-${cur*100}%)`;dots.querySelectorAll('i').forEach((d,k)=>d.classList.toggle('on',k===cur));track.querySelectorAll('.slide').forEach((e,k)=>e.classList.toggle('on',k===cur));fit()}
+function fit(){const sl=track.children[cur],v=track.parentElement;if(sl&&v)v.style.height=(sl.offsetHeight+56)+'px'}
+addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);new ResizeObserver(fit).observe(track);
+function auto(){clearInterval(timer);if(!RM)timer=setInterval(()=>go(cur+1),9000)}
+$('#cprev').onclick=()=>{go(cur-1);auto()};$('#cnext').onclick=()=>{go(cur+1);auto()};
+dots.onclick=e=>{if(e.target.dataset.i){go(+e.target.dataset.i);auto()}};
+let sx=null;const cv=$('#car');cv.addEventListener('pointerdown',e=>{sx=e.clientX});cv.addEventListener('pointerup',e=>{if(sx!=null&&Math.abs(e.clientX-sx)>50){go(cur+(e.clientX<sx?1:-1));auto()}sx=null});
+cv.addEventListener('mouseenter',()=>clearInterval(timer));cv.addEventListener('mouseleave',auto);
+go(0);auto();
+})();
+
+go();boot();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(pill);
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,12 @@
 {
+  "redirects": [
+    { "source": "/sobre", "destination": "/#sobre", "permanent": false },
+    { "source": "/edicoes", "destination": "/#experience", "permanent": false },
+    { "source": "/hall-de-estrelas", "destination": "/#hall", "permanent": false },
+    { "source": "/patrocinadores", "destination": "/#patrocinadores", "permanent": false },
+    { "source": "/academy", "destination": "/#academy", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/(.*)", "destination": "/app.html" }
   ]
 }
