@@ -7,6 +7,6 @@
     { "source": "/academy", "destination": "/#academy", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/app.html" }
+    { "source": "/((?!api/).*)", "destination": "/app.html" }
   ]
 }
